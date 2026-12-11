@@ -11,7 +11,7 @@ from .ppo_context import apply_push
 
 
 @torch.no_grad()
-def score_windows(model, mdp, window, *, event_mode, push_enabled, seed):
+def score_windows(model, mdp, window, *, event_mode, push_enabled, seed, observe=None):
     """Use recorded actions/context; draw fresh kicks from a private RNG."""
     generator = torch.Generator(device=window["a"].device).manual_seed(seed)
     state = unflatten_state(window["s"][:, 0])
@@ -26,20 +26,25 @@ def score_windows(model, mdp, window, *, event_mode, push_enabled, seed):
         action = window["a"][:, step]
         normalized = mdp.normalize_context(context)
         previous = state
-        reward_state = model.step(previous, action, normalized)
+        reward_state = (model.step(previous, action, normalized, force_fp32=True) if observe is not None
+                        else model.step(previous, action, normalized))
         state = reward_state
         if event_mode == "factorized" and push_enabled and mdp.ppo_alignment:
             random = torch.rand((len(alive), 2), device=state[0].device, generator=generator)
             state = apply_push(state, context, mdp.dt, mdp.ppo_alignment, random)
         event = window["push_mask"][:, step]
         pushed |= event
-        if step+1 in (1, 8, 16, 32):
+        if step+1 in (1, 8, 16, 32) or (observe is not None and step+1 == 16):
             observed = unflatten_state(window["s1_observed"][:, step])
             # The terminal target precedes any post-reset kick. This changes
             # the comparison state only, never the model's input or carry.
             terminal = window["done"][:, step, None]
             scored = (*state[:2], torch.where(terminal, reward_state[2], state[2]), *state[3:])
             error = model.weighted_sq_error(scored, observed).mean(-1)
+            if observe is not None:
+                observe(step+1, scored, observed, alive, pushed, error)
+                alive &= ~window["done"][:, step]
+                continue
             forces = model.contact_forces(reward_state, action, normalized) if model.predict_contact_forces else None
             reward = mdp.reward(reward_state, previous, action, window["a_prev"][:, step], context,
                                 contact_forces=forces, smooth_contact=True)
@@ -102,6 +107,10 @@ def evaluate_checkpoints(env, learner, lifecycle, args):
         actors[path] = torch.jit.load(path, map_location=learner.device).eval()
     keys = ("s", "s1_observed", "a", "a_prev", "xi", "done", "push_mask", "r")
     result = {}
+    extended = getattr(args, "physical_diagnostics", False)
+    if extended:
+        from .physical_diagnostics import PhysicalDiagnostics
+        diagnostics = PhysicalDiagnostics(args, learner.mdp, models)
     raw = env.unwrapped
     event = raw.event_manager
     timers = getattr(event, "_interval_term_time_left_wp", None)
@@ -123,16 +132,40 @@ def evaluate_checkpoints(env, learner, lifecycle, args):
         control = defaultdict(list)
         for step in range(args.steps):
             lifecycle.play_command(args, env, step)
-            action = actor(obs["policy"])
+            policy_obs = obs["policy"]
+            if extended:
+                # Update the latest command slots after an externally scheduled
+                # change or reset, without advancing the observation history.
+                policy_obs = policy_obs.clone()
+                policy_obs[:, 15:18] = (raw.command_manager.get_term("base_velocity").command
+                                         * policy_obs.new_tensor((2., 2., .25)))
+                terrain = raw.scene.terrain
+                terrain_ids = torch.stack(tuple(raw._d5w_tensor(getattr(terrain, k))
+                                                for k in ("terrain_levels", "terrain_types")), -1).clone()
+            action = actor(policy_obs)
             if action.shape != (env.num_envs, learner.mdp.num_joints):
                 raise ValueError(f"Unexpected Actor output shape from {source}: {action.shape}")
             obs, _, _, extras = env.step(action.clamp(-10, 10))
             transition = extras["mimic_wm"]
-            transitions.append({key: transition[key].to(learner.device).clone() for key in keys})
+            if extended:
+                row = {key: transition[key].detach().to("cpu", copy=True) for key in keys}
+                row["terrain"] = terrain_ids.cpu()
+                row["actor_raw"] = action.detach().to("cpu", copy=True)
+                executed = raw._d5w_delayed_actions.clone()
+                executed[:, :12] += transition["xi"][:, 36:48] * raw._d5w_inverse_leg_scale
+                # A reset may clear controller buffers after applying the action.
+                diagnostics.observe_controller(row, executed.cpu())
+                transitions.append(row)
+            else:
+                transitions.append({key: transition[key].to(learner.device).clone() for key in keys})
             for key, value in extras["velocity_metrics"].items():
                 if key in {"Eval/vx_mae", "Eval/vy_mae", "Eval/wz_mae", "Eval/failure_rate",
                            "Eval/real_objective_norm"}:
                     control[key].append(float(value))
+        if extended:
+            control_summary = {key: sum(values)/len(values) for key, values in control.items()}
+            diagnostics.score_source(source, transitions, control_summary)
+            continue
         size = len(transitions)//32 * 32
         window = {}
         for key in keys:
@@ -145,6 +178,8 @@ def evaluate_checkpoints(env, learner, lifecycle, args):
                                             push_enabled=push, seed=args.seed)
                        for path, (wm, _, mode, push) in models.items()},
         }
+    if extended:
+        return diagnostics.finish()
     return {"task": args.task, "seed": args.seed, "protocol": "matched actions, sampled events, no oracle",
             "fixed_commands": args.eval_commands, "terrain_curriculum_frozen": True,
             "simulator_push_enabled": learner.cfg.wm_push_enabled, "sources": result}

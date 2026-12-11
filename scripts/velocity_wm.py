@@ -60,6 +60,11 @@ def main(argv=None):
     parser.add_argument("--checkpoint")
     parser.add_argument("--wm_eval_checkpoint", action="append", default=[],
                         help="Compare this checkpoint on fresh matched trajectories; repeat in play mode")
+    parser.add_argument("--physical_diagnostics", action="store_true",
+                        help="Frozen four-arm Titatit mechanism diagnostics in play mode")
+    parser.add_argument("--diagnostic_batch", type=int, default=256)
+    parser.add_argument("--diagnostic_samples", type=int, default=4,
+                        help="Gradient and equivalence samples per delay and trajectory source")
     parser.add_argument("--wm_eval_ppo_policy", action="append", default=[],
                         help="Include an RSL-RL exported policy.pt as a frozen trajectory source")
     parser.add_argument("--init_from_flat", help="Start a new Rough run from a Flat Actor/WM checkpoint; fresh Critic/replay/optimizers")
@@ -142,6 +147,10 @@ def main(argv=None):
     add_launcher_args(parser)
     parser.set_defaults(device="cuda:0")
     args = parser.parse_args(argv)
+    if args.physical_diagnostics and (args.mode != "play" or not args.checkpoint
+            or len(args.wm_eval_checkpoint) != 3 or args.wm_eval_ppo_policy
+            or min(args.diagnostic_batch, args.diagnostic_samples) < 1):
+        parser.error("Physical diagnostics require four WM checkpoints in A/B/C/D order and positive diagnostic sizes")
     if args.wm_eval_checkpoint or args.wm_eval_ppo_policy:
         if args.mode != "play" or not args.checkpoint or args.steps < 32:
             parser.error("Matched evaluation requires play, --checkpoint and at least 32 steps")
@@ -279,7 +288,7 @@ def main(argv=None):
             if args.wm_eval_checkpoint or args.wm_eval_ppo_policy:
                 from basic_loco_lib.envs.basic.surpermimic.diff.matched_evaluation import evaluate_checkpoints
                 report = evaluate_checkpoints(env, learner, lifecycle, args)
-                path = Path(args.log_dir, "matched_evaluation.json")
+                path = Path(args.log_dir, "matched_evaluation_extended.json" if args.physical_diagnostics else "matched_evaluation.json")
                 path.write_text(json.dumps(report, indent=2, allow_nan=False))
                 print(path, flush=True)
                 return

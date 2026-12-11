@@ -2,6 +2,8 @@
 
 This snapshot includes the Titatit OfficialPD world-model ablation and its recorded training data. See [experiment documentation](docs/) and [logs](logs/).
 
+The [Physical Input mechanism diagnostic](docs/iros_physical_diagnostics.md) uses the frozen Experiment 3 seed 1 checkpoints. See the [full evaluation summary](logs/iros_physical_diagnostics/seed1_eval101/diagnostic_summary.md) for results.
+
 For TensorBoard, decompress any `events.out.tfevents.*.gz` file with `gzip -dk <file>` before loading its run. The log snapshot includes metrics, run configurations, and evaluation results. Model checkpoints and ONNX exports are stored separately from this repository.
 
 ## D5W locomotion

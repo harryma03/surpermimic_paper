@@ -1,0 +1,86 @@
+{
+  "task": "Titatit-OfficialPD-Filter-Velocity-Rough-WM-Warp",
+  "seed": 101,
+  "training_seeds": 1,
+  "horizons": [
+    1,
+    8,
+    16,
+    32
+  ],
+  "num_envs": 8,
+  "steps": 64,
+  "sources": {
+    "A": {
+      "checkpoint": "logs/iros_exp3/legacy_monolithic/seed_1/last.pt",
+      "control": {
+        "Eval/failure_rate": 0.0,
+        "Eval/real_objective_norm": 0.286113577807555,
+        "Eval/vx_mae": 0.41254512313753366,
+        "Eval/vy_mae": 0.1777277726214379,
+        "Eval/wz_mae": 0.34043527126777917
+      },
+      "windows": "windows_A.npz",
+      "real_sim_steps": 512,
+      "unscored_tail_steps": 0
+    },
+    "B": {
+      "checkpoint": "logs/iros_exp3/physical_monolithic/seed_1/last.pt",
+      "control": {
+        "Eval/failure_rate": 0.0,
+        "Eval/real_objective_norm": 0.3758757746400079,
+        "Eval/vx_mae": 0.3256434225477278,
+        "Eval/vy_mae": 0.16033283271826804,
+        "Eval/wz_mae": 0.25830056122504175
+      },
+      "windows": "windows_B.npz",
+      "real_sim_steps": 512,
+      "unscored_tail_steps": 0
+    },
+    "C": {
+      "checkpoint": "logs/iros_exp3/legacy_factorized/seed_1/last.pt",
+      "control": {
+        "Eval/failure_rate": 0.001953125,
+        "Eval/real_objective_norm": 0.3788414361260948,
+        "Eval/vx_mae": 0.3690447029657662,
+        "Eval/vy_mae": 0.1518022804229986,
+        "Eval/wz_mae": 0.29758394486270845
+      },
+      "windows": "windows_C.npz",
+      "real_sim_steps": 512,
+      "unscored_tail_steps": 0
+    },
+    "D": {
+      "checkpoint": "logs/iros_exp3/physical_factorized/seed_1/last.pt",
+      "control": {
+        "Eval/failure_rate": 0.0,
+        "Eval/real_objective_norm": 0.40398113991250284,
+        "Eval/vx_mae": 0.3682535126572475,
+        "Eval/vy_mae": 0.13974215893540531,
+        "Eval/wz_mae": 0.20377701992401853
+      },
+      "windows": "windows_D.npz",
+      "real_sim_steps": 512,
+      "unscored_tail_steps": 0
+    }
+  },
+  "device": "cuda:0",
+  "checked_frozen_parameter_and_buffer_versions": true,
+  "protocol": "Frozen policies, weights and normalizers; recorded actions/pre-step context; no future state inputs; independent sampled push for factorized models",
+  "window_stride": 32,
+  "end_terminal_valid": true,
+  "simulator_push_enabled": true,
+  "command_labels": [
+    "forward",
+    "backward",
+    "left",
+    "right",
+    "positive_yaw",
+    "negative_yaw",
+    "combined"
+  ],
+  "condition_codes": {
+    "mixed": -1,
+    "unrecognized_command": -2
+  }
+}
