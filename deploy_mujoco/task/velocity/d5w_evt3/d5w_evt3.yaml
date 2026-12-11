@@ -1,0 +1,20 @@
+# All joint vectors use training order: FL/FR/RL/RR legs, then four wheels.
+xml_path: scene.xml
+simulation_dt: 0.005
+control_decimation: 4
+obs_history_length: 6
+initial_pos: [0, 0, 0.6]
+default_joint_pos: [0, 0.785, -1.57, 0, 0.785, -1.57, 0, 0.785, -1.57, 0, 0.785, -1.57, 0, 0, 0, 0]
+leg_position_scale: 0.5
+wheel_velocity_scale: 15.0
+action_clip: 10.0
+leg_kp: 60.0
+leg_kd: 3.0
+wheel_kd: 0.5
+gait_frequency: 1.4
+gait_offset: 0.5
+phi_contact: 0.5
+command_ranges:
+  vx: [-1.6, 1.6]
+  vy: [-0.75, 0.75]
+  wz: [-1.5, 1.5]

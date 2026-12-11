@@ -1,0 +1,8 @@
+{
+  "mode": "full_state",
+  "scenario": "wplus",
+  "frames": 200,
+  "leg_action_difference_rms": 0.455149716281585,
+  "wheel_action_difference_rms": 0.2779668930071561,
+  "wheel_action_rms": 0.8153150728382176
+}

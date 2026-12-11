@@ -1,0 +1,24 @@
+[package]
+
+# Semantic Versioning is used: https://semver.org/
+version = "0.3.0"
+
+# Description
+category = "isaaclab"
+readme  = "README.md"
+
+title = "D5W Locomotion"
+author = "Basic Loco Lib contributors"
+maintainer = "Basic Loco Lib maintainers"
+description = "D5W EVT3 PPO and world-model locomotion training for Isaac Lab."
+repository = "" # Set when the public repository URL is confirmed.
+keywords = ["locomotion", "reinforcement-learning", "isaaclab"]
+
+[dependencies]
+"isaaclab" = {}
+"isaaclab_assets" = {}
+"isaaclab_rl" = {}
+"isaaclab_tasks" = {}
+
+[[python.module]]
+name = "basic_loco_lib"

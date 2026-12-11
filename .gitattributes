@@ -1,0 +1,17 @@
+# copied and modified from https://github.com/NVIDIA/warp/blob/main/.gitattributes
+* text=auto
+*.sh text eol=LF
+*.usd -text
+*.dae -text
+*.mtl -text
+*.obj -text
+*.gif -text
+*.png -text
+*.jpg -text
+*.psd -text
+*.mp4 -text
+*.usda -text
+*.hdr -text
+*.pt -text
+*.jit -text
+doc/sim2sim.gif -text

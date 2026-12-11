@@ -1,0 +1,436 @@
+{
+  "target": {
+    "threshold": 0.45,
+    "rolling_window": 100,
+    "consecutive": 50
+  },
+  "tail_iterations": 500,
+  "time_to_target": [
+    {
+      "group": "legacy_monolithic",
+      "seed": 1,
+      "reached": false,
+      "iteration": null,
+      "seconds": null,
+      "steps": null,
+      "last_iteration": 10000,
+      "last_seconds": 5287.57080078125,
+      "last_steps": 102662144.0
+    },
+    {
+      "group": "legacy_monolithic",
+      "seed": 2,
+      "reached": false,
+      "iteration": null,
+      "seconds": null,
+      "steps": null,
+      "last_iteration": 99,
+      "last_seconds": 51.735260009765625,
+      "last_steps": 1273856.0
+    },
+    {
+      "group": "physical_monolithic",
+      "seed": 1,
+      "reached": true,
+      "iteration": 4663,
+      "seconds": 2523.892822265625,
+      "steps": 48009216.0,
+      "last_iteration": 10000,
+      "last_seconds": 5301.05908203125,
+      "last_steps": 102662144.0
+    },
+    {
+      "group": "legacy_factorized",
+      "seed": 1,
+      "reached": true,
+      "iteration": 2246,
+      "seconds": 1145.1632080078125,
+      "steps": 23261184.0,
+      "last_iteration": 10000,
+      "last_seconds": 5080.783203125,
+      "last_steps": 102662144.0
+    },
+    {
+      "group": "physical_factorized",
+      "seed": 1,
+      "reached": true,
+      "iteration": 5237,
+      "seconds": 2801.66845703125,
+      "steps": 53886976.0,
+      "last_iteration": 10000,
+      "last_seconds": 5326.94921875,
+      "last_steps": 102662144.0
+    }
+  ],
+  "effects": [
+    {
+      "metric": "Eval/normalized_reward",
+      "effect": "physical",
+      "pairs": 1,
+      "mean": 0.03779114028811453,
+      "std": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "preference": "higher"
+    },
+    {
+      "metric": "Eval/normalized_reward",
+      "effect": "event",
+      "pairs": 1,
+      "mean": 0.021527477666735628,
+      "std": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "preference": "higher"
+    },
+    {
+      "metric": "Eval/normalized_reward",
+      "effect": "interaction",
+      "pairs": 1,
+      "mean": -0.022045281887054458,
+      "std": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "preference": "higher"
+    },
+    {
+      "metric": "Eval/linear_velocity_mae_x",
+      "effect": "physical",
+      "pairs": 1,
+      "mean": -0.010404379695653929,
+      "std": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "preference": "lower"
+    },
+    {
+      "metric": "Eval/linear_velocity_mae_x",
+      "effect": "event",
+      "pairs": 1,
+      "mean": -0.0043876293599605515,
+      "std": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "preference": "lower"
+    },
+    {
+      "metric": "Eval/linear_velocity_mae_x",
+      "effect": "interaction",
+      "pairs": 1,
+      "mean": 0.014552211463451398,
+      "std": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "preference": "lower"
+    },
+    {
+      "metric": "Eval/linear_velocity_mae_y",
+      "effect": "physical",
+      "pairs": 1,
+      "mean": -0.014329175740480427,
+      "std": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "preference": "lower"
+    },
+    {
+      "metric": "Eval/linear_velocity_mae_y",
+      "effect": "event",
+      "pairs": 1,
+      "mean": -0.0037831263393163506,
+      "std": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "preference": "lower"
+    },
+    {
+      "metric": "Eval/linear_velocity_mae_y",
+      "effect": "interaction",
+      "pairs": 1,
+      "mean": 0.006852170914411537,
+      "std": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "preference": "lower"
+    },
+    {
+      "metric": "Eval/yaw_rate_mae",
+      "effect": "physical",
+      "pairs": 1,
+      "mean": -0.06565172666311264,
+      "std": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "preference": "lower"
+    },
+    {
+      "metric": "Eval/yaw_rate_mae",
+      "effect": "event",
+      "pairs": 1,
+      "mean": -0.007341979086399053,
+      "std": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "preference": "lower"
+    },
+    {
+      "metric": "Eval/yaw_rate_mae",
+      "effect": "interaction",
+      "pairs": 1,
+      "mean": 0.025815307259559606,
+      "std": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "preference": "lower"
+    },
+    {
+      "metric": "Eval/failures_per_1000_steps",
+      "effect": "physical",
+      "pairs": 1,
+      "mean": -0.1855875677093864,
+      "std": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "preference": "lower"
+    },
+    {
+      "metric": "Eval/failures_per_1000_steps",
+      "effect": "event",
+      "pairs": 1,
+      "mean": 0.006876627899706389,
+      "std": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "preference": "lower"
+    },
+    {
+      "metric": "Eval/failures_per_1000_steps",
+      "effect": "interaction",
+      "pairs": 1,
+      "mean": -0.02726236914098268,
+      "std": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "preference": "lower"
+    },
+    {
+      "metric": "Eval/terrain_level",
+      "effect": "physical",
+      "pairs": 1,
+      "mean": 0.910314291715622,
+      "std": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "preference": "higher"
+    },
+    {
+      "metric": "Eval/terrain_level",
+      "effect": "event",
+      "pairs": 1,
+      "mean": 0.01689619517326335,
+      "std": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "preference": "higher"
+    },
+    {
+      "metric": "Eval/terrain_level",
+      "effect": "interaction",
+      "pairs": 1,
+      "mean": 0.15333764123916538,
+      "std": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "preference": "higher"
+    },
+    {
+      "metric": "Eval/action_rate",
+      "effect": "physical",
+      "pairs": 1,
+      "mean": -0.024974116802215562,
+      "std": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "preference": "lower"
+    },
+    {
+      "metric": "Eval/action_rate",
+      "effect": "event",
+      "pairs": 1,
+      "mean": -0.004108857333660121,
+      "std": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "preference": "lower"
+    },
+    {
+      "metric": "Eval/action_rate",
+      "effect": "interaction",
+      "pairs": 1,
+      "mean": 0.10664495420455922,
+      "std": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "preference": "lower"
+    },
+    {
+      "metric": "WM/heldout_error_1step",
+      "effect": "physical",
+      "pairs": 1,
+      "mean": -0.0008215250819921457,
+      "std": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "preference": "lower"
+    },
+    {
+      "metric": "WM/heldout_error_1step",
+      "effect": "event",
+      "pairs": 1,
+      "mean": -0.001989899277687078,
+      "std": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "preference": "lower"
+    },
+    {
+      "metric": "WM/heldout_error_1step",
+      "effect": "interaction",
+      "pairs": 1,
+      "mean": 0.013349757790565478,
+      "std": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "preference": "lower"
+    },
+    {
+      "metric": "WM/heldout_error_8step",
+      "effect": "physical",
+      "pairs": 1,
+      "mean": 0.07703645855188368,
+      "std": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "preference": "lower"
+    },
+    {
+      "metric": "WM/heldout_error_8step",
+      "effect": "event",
+      "pairs": 1,
+      "mean": -0.08775582641363144,
+      "std": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "preference": "lower"
+    },
+    {
+      "metric": "WM/heldout_error_8step",
+      "effect": "interaction",
+      "pairs": 1,
+      "mean": 0.04167256176471712,
+      "std": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "preference": "lower"
+    },
+    {
+      "metric": "WM/heldout_error_16step",
+      "effect": "physical",
+      "pairs": 1,
+      "mean": 0.3656106519699096,
+      "std": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "preference": "lower"
+    },
+    {
+      "metric": "WM/heldout_error_16step",
+      "effect": "event",
+      "pairs": 1,
+      "mean": -0.25359900236129773,
+      "std": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "preference": "lower"
+    },
+    {
+      "metric": "WM/heldout_error_16step",
+      "effect": "interaction",
+      "pairs": 1,
+      "mean": 0.12013568878173819,
+      "std": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "preference": "lower"
+    },
+    {
+      "metric": "WM/heldout_error_32step",
+      "effect": "physical",
+      "pairs": 1,
+      "mean": 2.520251660346985,
+      "std": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "preference": "lower"
+    },
+    {
+      "metric": "WM/heldout_error_32step",
+      "effect": "event",
+      "pairs": 1,
+      "mean": -0.8329274988174438,
+      "std": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "preference": "lower"
+    },
+    {
+      "metric": "WM/heldout_error_32step",
+      "effect": "interaction",
+      "pairs": 1,
+      "mean": 0.4100722789764406,
+      "std": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "preference": "lower"
+    },
+    {
+      "metric": "time_to_target_seconds",
+      "effect": "physical",
+      "pairs": 0,
+      "mean": null,
+      "std": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "preference": "lower"
+    },
+    {
+      "metric": "time_to_target_seconds",
+      "effect": "event",
+      "pairs": 0,
+      "mean": null,
+      "std": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "preference": "lower"
+    },
+    {
+      "metric": "time_to_target_seconds",
+      "effect": "interaction",
+      "pairs": 0,
+      "mean": null,
+      "std": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "preference": "lower"
+    }
+  ],
+  "run_count": 5,
+  "missing_groups_by_seed": {
+    "1": [],
+    "2": [
+      "physical_monolithic",
+      "legacy_factorized",
+      "physical_factorized"
+    ]
+  }
+}

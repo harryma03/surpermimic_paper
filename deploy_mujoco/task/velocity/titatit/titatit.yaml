@@ -1,0 +1,24 @@
+# Training order: FL/FR/RL/RR legs, followed by FL/FR/RL/RR wheels.
+xml_path: scene.xml
+simulation_dt: 0.002
+control_decimation: 10
+obs_history_length: 6
+initial_pos: [0, 0, 0.5]
+default_joint_pos: [-0.04, 0.7029, -1.4057, 0.04, 0.7029, -1.4057, -0.04, -0.7029, 1.4057, 0.04, -0.7029, 1.4057, 0, 0, 0, 0]
+leg_position_scale: [0.125, 0.25, 0.25, 0.125, 0.25, 0.25, 0.125, 0.25, 0.25, 0.125, 0.25, 0.25]
+wheel_action_mode: pd_offset
+wheel_position_offset_scale: 0.25
+action_clip: 10.0
+leg_kp: 60.0
+leg_kd: 1.5
+wheel_kp: 10.0
+wheel_kd: 0.5
+effort_limits: [55.0, 10.0]
+base_height_target: 0.4075
+gait_frequency: 1.4
+gait_offset: 0.5
+phi_contact: 0.5
+command_ranges:
+  vx: [-1.6, 1.6]
+  vy: [-0.75, 0.75]
+  wz: [-1.5, 1.5]

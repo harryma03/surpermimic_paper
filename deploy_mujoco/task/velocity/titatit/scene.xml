@@ -1,0 +1,164 @@
+<mujoco model="Titatit">
+  <!--Model from titatit_wm.urdf. The simplified base mesh is visual only.-->
+  <compiler angle="radian" eulerseq="XYZ" fusestatic="true" meshdir="../../../../source/basic_loco_lib/basic_loco_lib/assets/titatit/meshes" />
+  <option timestep="0.002" integrator="implicitfast" />
+  <asset>
+    <mesh name="base_link" file="base_mujoco.stl" />
+    <mesh name="FL_battery" file="FL_battery.STL" />
+    <mesh name="FR_battery" file="FR_battery.STL" />
+    <mesh name="RL_battery" file="RL_battery.STL" />
+    <mesh name="RR_battery" file="RR_battery.STL" />
+    <mesh name="FR_hip_link" file="FR_hip.STL" />
+    <mesh name="FR_thigh_link" file="FR_thigh_mujoco.stl" />
+    <mesh name="FR_calf_link" file="FR_calf.STL" />
+    <mesh name="FL_hip_link" file="FL_hip.STL" />
+    <mesh name="FL_thigh_link" file="FL_thigh_mujoco.stl" />
+    <mesh name="FL_calf_link" file="FL_calf.STL" />
+    <mesh name="RR_hip_link" file="RR_hip.STL" />
+    <mesh name="RR_thigh_link" file="RR_thigh_mujoco.stl" />
+    <mesh name="RR_calf_link" file="RR_calf.STL" />
+    <mesh name="RL_hip_link" file="RL_hip.STL" />
+    <mesh name="RL_thigh_link" file="RL_thigh_mujoco.stl" />
+    <mesh name="RL_calf_link" file="RL_calf.STL" />
+  </asset>
+  <worldbody>
+    <light pos="0 0 4" dir="0 0 -1" />
+    <geom name="ground" type="plane" size="0 0 0.1" rgba="0.42 0.46 0.38 1" />
+    <body name="base_link">
+      <inertial pos="9.657E-05 4.946E-06 0.018311" mass="26.085" fullinertia="0.13241 0.21427 0.29638 -1.5238E-05 2.9159E-07 3.83E-07" />
+      <freejoint name="root" />
+      <geom name="base_link_visual_0" pos="0 0 0" euler="0 0 0" type="mesh" mesh="base_link" contype="0" conaffinity="0" group="2" rgba="0.75294 0.75294 0.75294 1" />
+      <geom name="base_link_collision_1" pos="-0.000165 0 0.015975" euler="0 0 0" type="box" size="0.5109805 0.1562305 0.104825" group="3" rgba="0 0 0 0" />
+      <body name="FL_battery" pos="0.09775 0.07 0" euler="0 0 0">
+        <inertial pos="0.00062777 2.6528E-05 0.04828" mass="0.8755" fullinertia="0.001643929998 0.001981452758 0.0008182831567 0 0 0" />
+        <geom name="FL_battery_visual_0" pos="0 0 0.001" euler="0 0 0" type="mesh" mesh="FL_battery" contype="0" conaffinity="0" group="2" rgba="0.69804 0.69804 0.69804 1" />
+      </body>
+      <body name="FR_battery" pos="0.09775 -0.07 0" euler="0 0 0">
+        <inertial pos="0.00062778 2.6525E-05 0.04828" mass="0.8755" fullinertia="0.001643929998 0.001981452758 0.0008182831567 0 0 0" />
+        <geom name="FR_battery_visual_0" pos="0 0 0.001" euler="0 0 0" type="mesh" mesh="FR_battery" contype="0" conaffinity="0" group="2" rgba="0.69804 0.69804 0.69804 1" />
+      </body>
+      <body name="RL_battery" pos="-0.09775 0.07 0" euler="0 0 0">
+        <inertial pos="0.00062778 2.6525E-05 0.04828" mass="0.8755" fullinertia="0.001643929998 0.001981452758 0.0008182831567 0 0 0" />
+        <geom name="RL_battery_visual_0" pos="0 0 0.001" euler="0 0 0" type="mesh" mesh="RL_battery" contype="0" conaffinity="0" group="2" rgba="0.69804 0.69804 0.69804 1" />
+      </body>
+      <body name="RR_battery" pos="-0.09775 -0.07 0" euler="0 0 0">
+        <inertial pos="0.00062778 2.6525E-05 0.04828" mass="0.8755" fullinertia="0.001643929998 0.001981452758 0.0008182831567 0 0 0" />
+        <geom name="RR_battery_visual_0" pos="0 0 0.001" euler="0 0 0" type="mesh" mesh="RR_battery" contype="0" conaffinity="0" group="2" rgba="0.69804 0.69804 0.69804 1" />
+      </body>
+      <body name="imu_link" pos="0 0 0" euler="0 0 0">
+        <inertial pos="0 0 0" mass="0.001" fullinertia="0.0001 0.0001 0.0001 0 0 0" />
+        <geom name="imu_link_visual_0" pos="0 0 0" euler="0 0 0" type="box" size="0.0005 0.0005 0.0005" contype="0" conaffinity="0" group="2" rgba="0.75 0.75 0.75 1" />
+      </body>
+      <body name="FR_hip_link" pos="0.26556 -0.0895 0" euler="0 0 0">
+        <inertial pos="0.00160252297910093 -5.02528763268312E-05 0.000638012238108419" mass="2.06397190555531" fullinertia="0.00430437092985315 0.00299819494811765 0.00227034789019073 1.35380384225143E-07 8.05396951733295E-05 1.53586089418605E-06" />
+        <joint name="FR_hip_joint" axis="1 0 0" range="-0.802851455917 0.802851455917" />
+        <geom name="FR_hip_link_visual_0" pos="0 0 0" euler="1.57079632679 0 -1.57079632679" type="mesh" mesh="FR_hip_link" contype="0" conaffinity="0" group="2" rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+        <body name="FR_thigh_link" pos="0 -0.1426 0" euler="0 0 0">
+          <inertial pos="0.0198087014081886 -0.000674482855501034 -0.0280301093531328" mass="3.08319251948682" fullinertia="0.00295324326282497 0.00650084021284014 0.00882715494821773 0.000104319176394184 8.03836095808116E-05 -9.51221262655706E-06" />
+          <joint name="FR_thigh_joint" axis="0 1 0" range="-1.0471975512 4.18879020479" />
+          <geom name="FR_thigh_link_visual_0" pos="0 0 0" euler="0 1.57079632679 -1.57079632679" type="mesh" mesh="FR_thigh_link" contype="0" conaffinity="0" group="2" rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+          <geom name="FR_thigh_link_collision_1" pos="0 0 -0.1" euler="0 1.57079632679 0" type="box" size="0.1 0.01225 0.017" group="3" rgba="0 0 0 0" />
+          <body name="FR_calf_link" pos="0 0 -0.2" euler="0 0 0">
+            <inertial pos="0.00183801243684462 -0.0116984049286687 -0.0953484729967358" mass="0.572442933713084" fullinertia="0.00342088883166828 0.00320088994828871 0.000305949337207612 -1.12898419970661E-05 -0.000117644209339197 -0.000355368616376005" />
+            <joint name="FR_calf_joint" axis="0 1 0" range="-2.69653369433 -0.916297857297" />
+            <geom name="FR_calf_link_visual_0" pos="0 0 0" euler="0 1.57079632679 -1.57079632679" type="mesh" mesh="FR_calf_link" contype="0" conaffinity="0" group="2" rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+            <geom name="FR_calf_link_collision_1" pos="0 0 -0.1" euler="0 1.57079632679 0" type="box" size="0.1 0.016 0.024" group="3" rgba="0 0 0 0" />
+            <body name="FR_foot_link" pos="0 0 -0.2" euler="0 0 0">
+              <inertial pos="0 -0.05 0" mass="1.5" fullinertia="0.00342 0.00674 0.00342 0.0 0.0 0.0" />
+              <joint name="FR_foot_joint" axis="0 1 0" />
+              <geom name="FR_foot_link_visual_0" pos="0 -0.04 0" euler="1.5708 0 0" type="cylinder" size="0.0948 0.01" contype="0" conaffinity="0" group="2" rgba="0.92 0.52 0.18 1" />
+              <geom name="FR_foot_link_collision_1" pos="0 -0.04 0" euler="1.5708 0 0" type="cylinder" size="0.0948 0.01" group="3" rgba="0 0 0 0" />
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="FL_hip_link" pos="0.26556 0.0895 0" euler="0 0 0">
+        <inertial pos="0.00160252327437051 5.02529016259551E-05 0.000637997677409064" mass="2.06397198838348" fullinertia="0.0043043711277157 0.00299819513265211 0.00227034785673471 -1.3538484105872E-07 8.05398285601337E-05 -1.54464162439579E-06" />
+        <joint name="FL_hip_joint" axis="1 0 0" range="-0.802851455917 0.802851455917" />
+        <geom name="FL_hip_link_visual_0" pos="0 0 0" euler="1.57079632679 0 1.57079632679" type="mesh" mesh="FL_hip_link" contype="0" conaffinity="0" group="2" rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+        <body name="FL_thigh_link" pos="0 0.1426 0" euler="0 0 0">
+          <inertial pos="0.0198087947770108 0.000674375301071346 -0.028030071953166" mass="3.08318468505764" fullinertia="0.00295323073173288 0.00650084806449413 0.00882715478563661 -0.000104303195974061 8.03870095692775E-05 9.51050169384557E-06" />
+          <joint name="FL_thigh_joint" axis="0 1 0" range="-1.0471975512 4.18879020479" />
+          <geom name="FL_thigh_link_visual_0" pos="0 0 0" euler="0 1.57079632679 1.57079632679" type="mesh" mesh="FL_thigh_link" contype="0" conaffinity="0" group="2" rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+          <geom name="FL_thigh_link_collision_1" pos="0 0 -0.1" euler="0 1.57079632679 0" type="box" size="0.1 0.01225 0.017" group="3" rgba="0 0 0 0" />
+          <body name="FL_calf_link" pos="0 0 -0.2" euler="0 0 0">
+            <inertial pos="0.00183801243684462 0.0116984049286687 -0.0953484729967358 " mass="0.572442933713084" fullinertia="0.00342088883166828 0.00320088994828871 0.000305949337207612 1.12898419970661E-05 -0.000117644209339197 0.000355368616376005" />
+            <joint name="FL_calf_joint" axis="0 1 0" range="-2.69653369433 -0.916297857297" />
+            <geom name="FL_calf_link_visual_0" pos="0 0 0" euler="0 1.57079632679 1.57079632679" type="mesh" mesh="FL_calf_link" contype="0" conaffinity="0" group="2" rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+            <geom name="FL_calf_link_collision_1" pos="0 0 -0.1" euler="0 1.57079632679 0" type="box" size="0.1 0.016 0.024" group="3" rgba="0 0 0 0" />
+            <body name="FL_foot_link" pos="0 0 -0.2" euler="0 0 0">
+              <inertial pos="0 0.05 0" mass="1.5" fullinertia="0.00342 0.00674 0.00342 0.0 0.0 0.0" />
+              <joint name="FL_foot_joint" axis="0 1 0" />
+              <geom name="FL_foot_link_visual_0" pos="0 0.04 0" euler="1.5708 0 0" type="cylinder" size="0.0948 0.01" contype="0" conaffinity="0" group="2" rgba="0.92 0.52 0.18 1" />
+              <geom name="FL_foot_link_collision_1" pos="0 0.04 0" euler="1.5708 0 0" type="cylinder" size="0.0948 0.01" group="3" rgba="0 0 0 0" />
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="RR_hip_link" pos="-0.26519 -0.0895 -0.0002" euler="0 0 0">
+        <inertial pos="-0.00160252297910093 -5.02528763268312E-05 0.000638012238108419" mass="2.06397190555531" fullinertia="0.00430437092985315 0.00299819494811765 0.00227034789019073 -1.35380384225143E-07 -8.05396951733295E-05 1.53586089418605E-06" />
+        <joint name="RR_hip_joint" axis="1 0 0" range="-0.802851455917 0.802851455917" />
+        <geom name="RR_hip_link_visual_0" pos="0 0 0" euler="1.57079632679 0 -1.57079632679" type="mesh" mesh="RR_hip_link" contype="0" conaffinity="0" group="2" rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+        <body name="RR_thigh_link" pos="0 -0.1426 0" euler="0 0 0">
+          <inertial pos="-0.0198087014081886 -0.000674482855501034 -0.0280301093531328" mass="3.08319251948682" fullinertia="0.00295324326282497 0.00650084021284014 0.00882715494821773 -0.000104319176394184 -8.03836095808116E-05 -9.51221262655706E-06" />
+          <joint name="RR_thigh_joint" axis="0 1 0" range="-4.18879020479 1.0471975512" />
+          <geom name="RR_thigh_link_visual_0" pos="0 0 0" euler="0 1.57079632679 -1.57079632679" type="mesh" mesh="RR_thigh_link" contype="0" conaffinity="0" group="2" rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+          <geom name="RR_thigh_link_collision_1" pos="0 0 -0.1" euler="0 1.57079632679 0" type="box" size="0.1 0.01225 0.017" group="3" rgba="0 0 0 0" />
+          <body name="RR_calf_link" pos="0 0 -0.2" euler="0 0 0">
+            <inertial pos="-0.00183801243684462 -0.0116984049286687 -0.0953484729967358" mass="0.572442933713084" fullinertia="0.00342088883166828 0.00320088994828871 0.000305949337207612 1.12898419970661E-05 0.000117644209339197 -0.000355368616376005" />
+            <joint name="RR_calf_joint" axis="0 1 0" range="0.916297857297 2.69653369433" />
+            <geom name="RR_calf_link_visual_0" pos="0 0 0" euler="0 1.57079632679 -1.57079632679" type="mesh" mesh="RR_calf_link" contype="0" conaffinity="0" group="2" rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+            <geom name="RR_calf_link_collision_1" pos="0 0 -0.1" euler="0 1.57079632679 0" type="box" size="0.1 0.016 0.024" group="3" rgba="0 0 0 0" />
+            <body name="RR_foot_link" pos="0 0 -0.2" euler="0 0 0">
+              <inertial pos="0 -0.05 0" mass="1.5" fullinertia="0.00342 0.00674 0.00342 0.0 0.0 0.0" />
+              <joint name="RR_foot_joint" axis="0 1 0" />
+              <geom name="RR_foot_link_visual_0" pos="0 -0.04 0" euler="1.5708 0 0" type="cylinder" size="0.0948 0.01" contype="0" conaffinity="0" group="2" rgba="0.92 0.52 0.18 1" />
+              <geom name="RR_foot_link_collision_1" pos="0 -0.04 0" euler="1.5708 0 0" type="cylinder" size="0.0948 0.01" group="3" rgba="0 0 0 0" />
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="RL_hip_link" pos="-0.26556 0.0895 0" euler="0 0 0">
+        <inertial pos="-0.00160252327437051 5.02529016259551E-05 0.000637997677409064" mass="2.06397198838348" fullinertia="0.0043043711277157 0.00299819513265211 0.00227034785673471 1.3538484105872E-07 -8.05398285601337E-05 -1.54464162439579E-06" />
+        <joint name="RL_hip_joint" axis="1 0 0" range="-0.802851455917 0.802851455917" />
+        <geom name="RL_hip_link_visual_0" pos="0 0 0" euler="1.57079632679 0 1.57079632679" type="mesh" mesh="RL_hip_link" contype="0" conaffinity="0" group="2" rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+        <body name="RL_thigh_link" pos="0 0.1426 0" euler="0 0 0">
+          <inertial pos="-0.0198087947770108 0.000674375301071346 -0.028030071953166" mass="3.08318468505764" fullinertia="0.00295323073173288 0.00650084806449413 0.00882715478563661 0.000104303195974061 -8.03870095692775E-05 9.51050169384557E-06" />
+          <joint name="RL_thigh_joint" axis="0 1 0" range="-4.18879020479 1.0471975512" />
+          <geom name="RL_thigh_link_visual_0" pos="0 0 0" euler="0 1.57079632679 1.57079632679" type="mesh" mesh="RL_thigh_link" contype="0" conaffinity="0" group="2" rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+          <geom name="RL_thigh_link_collision_1" pos="0 0 -0.1" euler="0 1.57079632679 0" type="box" size="0.1 0.01225 0.017" group="3" rgba="0 0 0 0" />
+          <body name="RL_calf_link" pos="0 0 -0.2" euler="0 0 0">
+            <inertial pos="-0.00183801243684462 0.0116984049286687 -0.0953484729967358" mass="0.572442933713084" fullinertia="0.00342088883166828 0.00320088994828871 0.000305949337207612 -1.12898419970661E-05 0.000117644209339197 0.000355368616376005" />
+            <joint name="RL_calf_joint" axis="0 1 0" range="0.916297857297 2.69653369433" />
+            <geom name="RL_calf_link_visual_0" pos="0 0 0" euler="0 1.57079632679 1.57079632679" type="mesh" mesh="RL_calf_link" contype="0" conaffinity="0" group="2" rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+            <geom name="RL_calf_link_collision_1" pos="0 0 -0.1" euler="0 1.57079632679 0" type="box" size="0.1 0.016 0.024" group="3" rgba="0 0 0 0" />
+            <body name="RL_foot_link" pos="0 0 -0.2" euler="0 0 0">
+              <inertial pos="0 0.05 0" mass="1.5" fullinertia="0.00342 0.00674 0.00342 0.0 0.0 0.0" />
+              <joint name="RL_foot_joint" axis="0 1 0" />
+              <geom name="RL_foot_link_visual_0" pos="0 0.04 0" euler="1.5708 0 0" type="cylinder" size="0.0948 0.01" contype="0" conaffinity="0" group="2" rgba="0.92 0.52 0.18 1" />
+              <geom name="RL_foot_link_collision_1" pos="0 0.04 0" euler="1.5708 0 0" type="cylinder" size="0.0948 0.01" group="3" rgba="0 0 0 0" />
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <motor name="FR_hip_joint" joint="FR_hip_joint" ctrlrange="-55 55" />
+    <motor name="FR_thigh_joint" joint="FR_thigh_joint" ctrlrange="-55 55" />
+    <motor name="FR_calf_joint" joint="FR_calf_joint" ctrlrange="-55 55" />
+    <motor name="FR_foot_joint" joint="FR_foot_joint" ctrlrange="-10 10" />
+    <motor name="FL_hip_joint" joint="FL_hip_joint" ctrlrange="-55 55" />
+    <motor name="FL_thigh_joint" joint="FL_thigh_joint" ctrlrange="-55 55" />
+    <motor name="FL_calf_joint" joint="FL_calf_joint" ctrlrange="-55 55" />
+    <motor name="FL_foot_joint" joint="FL_foot_joint" ctrlrange="-10 10" />
+    <motor name="RR_hip_joint" joint="RR_hip_joint" ctrlrange="-55 55" />
+    <motor name="RR_thigh_joint" joint="RR_thigh_joint" ctrlrange="-55 55" />
+    <motor name="RR_calf_joint" joint="RR_calf_joint" ctrlrange="-55 55" />
+    <motor name="RR_foot_joint" joint="RR_foot_joint" ctrlrange="-10 10" />
+    <motor name="RL_hip_joint" joint="RL_hip_joint" ctrlrange="-55 55" />
+    <motor name="RL_thigh_joint" joint="RL_thigh_joint" ctrlrange="-55 55" />
+    <motor name="RL_calf_joint" joint="RL_calf_joint" ctrlrange="-55 55" />
+    <motor name="RL_foot_joint" joint="RL_foot_joint" ctrlrange="-10 10" />
+  </actuator>
+</mujoco>

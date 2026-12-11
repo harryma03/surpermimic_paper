@@ -1,0 +1,2402 @@
+{
+  "sha256": "043fe6217001d68f52f3eca544416e83aebb24a38f30f657b4a15ecf407b35da",
+  "protocol": {
+    "version": "gym_ppo_v2",
+    "agent": {
+      "seed": 1,
+      "num_steps_per_env": 24,
+      "init_at_random_ep_len": true,
+      "max_iterations": 1,
+      "empirical_normalization": {},
+      "obs_groups": {
+        "actor": [
+          "policy"
+        ],
+        "critic": [
+          "critic"
+        ]
+      },
+      "clip_actions": 10.0,
+      "check_for_nan": true,
+      "save_interval": 100,
+      "class_name": "OnPolicyRunner",
+      "actor": {
+        "class_name": "MLPModel",
+        "hidden_dims": [
+          512,
+          256,
+          128
+        ],
+        "activation": "elu",
+        "obs_normalization": false,
+        "distribution_cfg": {
+          "class_name": "GaussianDistribution",
+          "init_std": 0.5,
+          "std_type": "scalar",
+          "std_range": [
+            1e-06,
+            1000000.0
+          ]
+        }
+      },
+      "critic": {
+        "class_name": "MLPModel",
+        "hidden_dims": [
+          512,
+          256,
+          128
+        ],
+        "activation": "elu",
+        "obs_normalization": false,
+        "distribution_cfg": null
+      },
+      "algorithm": {
+        "class_name": "basic_loco_lib.algo.ppo.gym_aligned_ppo:GymAlignedPPO",
+        "num_learning_epochs": 5,
+        "num_mini_batches": 4,
+        "learning_rate": 0.001,
+        "schedule": "adaptive",
+        "gamma": 0.99,
+        "lam": 0.95,
+        "entropy_coef": 0.01,
+        "desired_kl": 0.01,
+        "max_grad_norm": 1.0,
+        "optimizer": "adam",
+        "value_loss_coef": 1.0,
+        "use_clipped_value_loss": true,
+        "clip_param": 0.2,
+        "normalize_advantage_per_mini_batch": false,
+        "share_cnn_encoders": false,
+        "use_mixed_precision": false,
+        "rnd_cfg": null,
+        "symmetry_cfg": null
+      },
+      "torch_compile_mode": null,
+      "policy": {},
+      "d5w_config_version": "gym_ppo_v2",
+      "d5w_gym_history": true
+    },
+    "timing": {
+      "dt": 0.002,
+      "decimation": 10,
+      "episode_length_s": 20.0,
+      "only_positive_rewards": true,
+      "is_finite_horizon": false
+    },
+    "num_envs": 16,
+    "robot": {
+      "cloning_contexts": null,
+      "prim_path": "{ENV_REGEX_NS}/Robot",
+      "spawn": {
+        "asset_path": "/home/aiseon/robot_rl/surpermimic/surpermimic-loco-lib/source/basic_loco_lib/basic_loco_lib/assets/titatit/urdf/titatit_wm.urdf",
+        "usd_dir": null,
+        "usd_file_name": null,
+        "force_usd_conversion": false,
+        "make_instanceable": true,
+        "physics_variant": "physics",
+        "fix_base": false,
+        "root_link_name": null,
+        "link_density": 0.0,
+        "merge_fixed_joints": true,
+        "convert_mimic_joints_to_normal_joints": false,
+        "joint_drive": {
+          "drive_type": "force",
+          "target_type": "position",
+          "gains": {
+            "stiffness": 0.0,
+            "damping": 0.0
+          }
+        },
+        "collision_from_visuals": false,
+        "collision_type": "Convex Hull",
+        "self_collision": false,
+        "replace_cylinders_with_capsules": false,
+        "merge_mesh": false,
+        "ros_package_paths": [],
+        "robot_type": "Default",
+        "run_asset_transformer": true,
+        "run_multi_physics_conversion": true,
+        "debug_mode": false,
+        "func": "spawn_d5w_with_gym_collisions",
+        "visible": true,
+        "semantic_tags": null,
+        "copy_from_source": true,
+        "spawn_path": null,
+        "mass_props": null,
+        "deformable_props": null,
+        "volume_deformable_props": null,
+        "surface_deformable_props": null,
+        "mass_props_create_if_missing": false,
+        "rigid_props": {
+          "rigid_body_enabled": null,
+          "kinematic_enabled": null,
+          "disable_gravity": null,
+          "linear_damping": 0.0,
+          "angular_damping": 0.0,
+          "max_linear_velocity": 1000.0,
+          "max_angular_velocity": 1000.0,
+          "max_depenetration_velocity": 1.0,
+          "max_contact_impulse": null,
+          "enable_gyroscopic_forces": null,
+          "retain_accelerations": null,
+          "solver_position_iteration_count": null,
+          "solver_velocity_iteration_count": null,
+          "sleep_threshold": null,
+          "stabilization_threshold": null
+        },
+        "collision_props": {
+          "collision_enabled": null,
+          "contact_offset": 0.01,
+          "rest_offset": 0.0,
+          "mesh_collision_property": null,
+          "torsional_patch_radius": null,
+          "min_torsional_patch_radius": null
+        },
+        "activate_contact_sensors": true,
+        "scale": null,
+        "articulation_props": {
+          "articulation_enabled": null,
+          "fix_root_link": null,
+          "enabled_self_collisions": true,
+          "solver_position_iteration_count": 4,
+          "solver_velocity_iteration_count": 0,
+          "sleep_threshold": null,
+          "stabilization_threshold": null
+        },
+        "articulation_props_create_if_missing": false,
+        "fix_root_link": null,
+        "fixed_tendons_props": null,
+        "spatial_tendons_props": null,
+        "joint_drive_props": null,
+        "joint_drive_props_create_if_missing": false,
+        "ensure_drives_exist": false,
+        "visual_material_path": "material",
+        "visual_material": null,
+        "visual_material_bindings": {},
+        "physics_material_path": "material",
+        "physics_material": null
+      },
+      "init_state": {
+        "pos": [
+          0.0,
+          0.0,
+          0.5
+        ],
+        "rot": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "lin_vel": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ang_vel": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "joint_pos": {
+          "[FR]L_hip_joint": -0.04,
+          "[FR]R_hip_joint": 0.04,
+          "F[LR]_thigh_joint": 0.7029,
+          "R[LR]_thigh_joint": -0.7029,
+          "F[LR]_calf_joint": -1.4057,
+          "R[LR]_calf_joint": 1.4057,
+          ".*_foot_joint": 0.0
+        },
+        "joint_vel": {
+          ".*": 0.0
+        }
+      },
+      "collision_group": 0,
+      "debug_vis": false,
+      "disable_shape_checks": null,
+      "articulation_root_prim_path": null,
+      "soft_joint_pos_limit_factor": 0.9,
+      "joint_ordering": null,
+      "body_ordering": null,
+      "actuators": {
+        "legs": {
+          "joint_names_expr": [
+            "FL_hip_joint",
+            "FL_thigh_joint",
+            "FL_calf_joint",
+            "FR_hip_joint",
+            "FR_thigh_joint",
+            "FR_calf_joint",
+            "RL_hip_joint",
+            "RL_thigh_joint",
+            "RL_calf_joint",
+            "RR_hip_joint",
+            "RR_thigh_joint",
+            "RR_calf_joint"
+          ],
+          "actuator_effort_limit": null,
+          "actuator_velocity_limit": null,
+          "joint_effort_limit": null,
+          "joint_velocity_limit": null,
+          "effort_limit_sim": 55.0,
+          "velocity_limit_sim": {
+            ".*_hip_joint": 52.4,
+            ".*_(thigh|calf)_joint": 28.6
+          },
+          "stiffness": 25.0,
+          "damping": 0.625,
+          "armature": null,
+          "friction": null,
+          "dynamic_friction": null,
+          "viscous_friction": null,
+          "effort_limit": 55.0,
+          "velocity_limit": null,
+          "wheel_command": false
+        },
+        "wheels": {
+          "joint_names_expr": [
+            "FL_foot_joint",
+            "FR_foot_joint",
+            "RL_foot_joint",
+            "RR_foot_joint"
+          ],
+          "actuator_effort_limit": null,
+          "actuator_velocity_limit": null,
+          "joint_effort_limit": null,
+          "joint_velocity_limit": null,
+          "effort_limit_sim": 10.0,
+          "velocity_limit_sim": 25.0,
+          "stiffness": 10.0,
+          "damping": 0.5,
+          "armature": null,
+          "friction": null,
+          "dynamic_friction": null,
+          "viscous_friction": null,
+          "effort_limit": 10.0,
+          "velocity_limit": null,
+          "wheel_command": true
+        }
+      },
+      "actuator_value_resolution_debug_print": false
+    },
+    "terrain": {
+      "collision_group": -1,
+      "prim_path": "/World/ground",
+      "num_envs": 1,
+      "terrain_type": "generator",
+      "terrain_generator": {
+        "seed": null,
+        "curriculum": true,
+        "size": [
+          8.0,
+          8.0
+        ],
+        "border_width": 25.0,
+        "border_height": 1.0,
+        "num_rows": 10,
+        "num_cols": 20,
+        "color_scheme": "none",
+        "horizontal_scale": 0.05,
+        "vertical_scale": 0.005,
+        "slope_threshold": 0.75,
+        "sub_terrains": {
+          "rough_flat": {
+            "function": "rough_flat",
+            "proportion": 0.2,
+            "size": [
+              10.0,
+              10.0
+            ],
+            "convert_to_heightfield": true,
+            "flat_patch_sampling": null,
+            "border_width": 0.0,
+            "horizontal_scale": 0.1,
+            "vertical_scale": 0.005,
+            "slope_threshold": null,
+            "noise_range": [
+              -0.09,
+              0.09
+            ],
+            "noise_step": 0.005,
+            "downsampled_scale": 0.2
+          },
+          "slope_up": {
+            "function": "isaaclab.terrains.height_field.hf_terrains:pyramid_sloped_terrain",
+            "proportion": 0.1,
+            "size": [
+              10.0,
+              10.0
+            ],
+            "convert_to_heightfield": true,
+            "flat_patch_sampling": null,
+            "border_width": 0.0,
+            "horizontal_scale": 0.1,
+            "vertical_scale": 0.005,
+            "slope_threshold": null,
+            "slope_range": [
+              0.0,
+              0.7
+            ],
+            "platform_width": 3.0,
+            "inverted": false
+          },
+          "slope_down": {
+            "function": "isaaclab.terrains.height_field.hf_terrains:pyramid_sloped_terrain",
+            "proportion": 0.1,
+            "size": [
+              10.0,
+              10.0
+            ],
+            "convert_to_heightfield": true,
+            "flat_patch_sampling": null,
+            "border_width": 0.0,
+            "horizontal_scale": 0.1,
+            "vertical_scale": 0.005,
+            "slope_threshold": null,
+            "slope_range": [
+              0.0,
+              0.7
+            ],
+            "platform_width": 3.0,
+            "inverted": true
+          },
+          "wave": {
+            "function": "isaaclab.terrains.height_field.hf_terrains:wave_terrain",
+            "proportion": 0.1,
+            "size": [
+              10.0,
+              10.0
+            ],
+            "convert_to_heightfield": true,
+            "flat_patch_sampling": null,
+            "border_width": 0.0,
+            "horizontal_scale": 0.1,
+            "vertical_scale": 0.005,
+            "slope_threshold": null,
+            "amplitude_range": [
+              0.1,
+              0.4
+            ],
+            "num_waves": 3
+          },
+          "stairs_down": {
+            "function": "isaaclab.terrains.height_field.hf_terrains:pyramid_stairs_terrain",
+            "proportion": 0.2,
+            "size": [
+              10.0,
+              10.0
+            ],
+            "convert_to_heightfield": true,
+            "flat_patch_sampling": null,
+            "border_width": 0.0,
+            "horizontal_scale": 0.1,
+            "vertical_scale": 0.005,
+            "slope_threshold": null,
+            "step_height_range": [
+              0.05,
+              0.25
+            ],
+            "step_width": 0.31,
+            "platform_width": 3.0,
+            "inverted": true
+          },
+          "stairs_up": {
+            "function": "isaaclab.terrains.height_field.hf_terrains:pyramid_stairs_terrain",
+            "proportion": 0.1,
+            "size": [
+              10.0,
+              10.0
+            ],
+            "convert_to_heightfield": true,
+            "flat_patch_sampling": null,
+            "border_width": 0.0,
+            "horizontal_scale": 0.1,
+            "vertical_scale": 0.005,
+            "slope_threshold": null,
+            "step_height_range": [
+              0.05,
+              0.25
+            ],
+            "step_width": 0.31,
+            "platform_width": 3.0,
+            "inverted": false
+          },
+          "discrete": {
+            "function": "isaaclab.terrains.height_field.hf_terrains:discrete_obstacles_terrain",
+            "proportion": 0.2,
+            "size": [
+              10.0,
+              10.0
+            ],
+            "convert_to_heightfield": true,
+            "flat_patch_sampling": null,
+            "border_width": 0.0,
+            "horizontal_scale": 0.1,
+            "vertical_scale": 0.005,
+            "slope_threshold": null,
+            "obstacle_height_mode": "choice",
+            "obstacle_width_range": [
+              1.0,
+              2.0
+            ],
+            "obstacle_height_range": [
+              0.05,
+              0.25
+            ],
+            "num_obstacles": 20,
+            "platform_width": 3.0
+          }
+        },
+        "difficulty_range": [
+          0.0,
+          1.0
+        ],
+        "use_cache": false,
+        "cache_dir": "/tmp/isaaclab/terrains",
+        "newton_collision": "planar_mesh"
+      },
+      "usd_path": null,
+      "env_spacing": null,
+      "use_terrain_origins": true,
+      "visual_material": {
+        "func": "isaaclab.sim.spawners.materials.visual_materials:spawn_preview_surface",
+        "visible": true,
+        "semantic_tags": null,
+        "copy_from_source": true,
+        "spawn_path": null,
+        "diffuse_color": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "emissive_color": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "roughness": 0.5,
+        "metallic": 0.0,
+        "opacity": 1.0
+      },
+      "physics_material": {
+        "func": "isaaclab.sim.spawners.materials.physics_materials:spawn_rigid_body_material",
+        "static_friction": 0.2,
+        "dynamic_friction": 0.2,
+        "restitution": 0.0,
+        "density": null,
+        "compliant_contact_stiffness": null,
+        "compliant_contact_damping": null,
+        "compliant_contact_acceleration_spring": null,
+        "friction_combine_mode": "max",
+        "restitution_combine_mode": "average",
+        "damping_combine_mode": null
+      },
+      "max_init_terrain_level": 5,
+      "debug_vis": false
+    },
+    "observations": {
+      "policy": {
+        "terms": {
+          "velocity_commands": {
+            "func": "generated_commands",
+            "params": {
+              "command_name": "base_velocity"
+            },
+            "scale": [
+              2.0,
+              2.0,
+              0.25
+            ],
+            "clip": [
+              -100.0,
+              100.0
+            ],
+            "history": 6,
+            "noise": null
+          },
+          "base_ang_vel": {
+            "func": "base_ang_vel",
+            "params": {},
+            "scale": 0.25,
+            "clip": [
+              -400.0,
+              400.0
+            ],
+            "history": 6,
+            "noise": {
+              "func": "isaaclab.utils.noise.noise_model:uniform_noise",
+              "operation": "add",
+              "n_min": -0.2,
+              "n_max": 0.2
+            }
+          },
+          "projected_gravity": {
+            "func": "gravity",
+            "params": {
+              "noisy": true
+            },
+            "scale": null,
+            "clip": [
+              -100.0,
+              100.0
+            ],
+            "history": 6,
+            "noise": null
+          },
+          "joint_pos_rel": {
+            "func": "joint_position",
+            "params": {
+              "asset_cfg": {
+                "name": "robot",
+                "joint_names": [
+                  "FL_hip_joint",
+                  "FL_thigh_joint",
+                  "FL_calf_joint",
+                  "FR_hip_joint",
+                  "FR_thigh_joint",
+                  "FR_calf_joint",
+                  "RL_hip_joint",
+                  "RL_thigh_joint",
+                  "RL_calf_joint",
+                  "RR_hip_joint",
+                  "RR_thigh_joint",
+                  "RR_calf_joint",
+                  "FL_foot_joint",
+                  "FR_foot_joint",
+                  "RL_foot_joint",
+                  "RR_foot_joint"
+                ],
+                "joint_ids": [
+                  null,
+                  null,
+                  null
+                ],
+                "fixed_tendon_names": null,
+                "fixed_tendon_ids": [
+                  null,
+                  null,
+                  null
+                ],
+                "body_names": null,
+                "body_ids": [
+                  null,
+                  null,
+                  null
+                ],
+                "object_collection_names": null,
+                "object_collection_ids": [
+                  null,
+                  null,
+                  null
+                ],
+                "preserve_order": true
+              },
+              "noisy": true
+            },
+            "scale": null,
+            "clip": [
+              -100.0,
+              100.0
+            ],
+            "history": 6,
+            "noise": null
+          },
+          "joint_vel_rel": {
+            "func": "joint_vel",
+            "params": {
+              "asset_cfg": {
+                "name": "robot",
+                "joint_names": [
+                  "FL_hip_joint",
+                  "FL_thigh_joint",
+                  "FL_calf_joint",
+                  "FR_hip_joint",
+                  "FR_thigh_joint",
+                  "FR_calf_joint",
+                  "RL_hip_joint",
+                  "RL_thigh_joint",
+                  "RL_calf_joint",
+                  "RR_hip_joint",
+                  "RR_thigh_joint",
+                  "RR_calf_joint",
+                  "FL_foot_joint",
+                  "FR_foot_joint",
+                  "RL_foot_joint",
+                  "RR_foot_joint"
+                ],
+                "joint_ids": [
+                  null,
+                  null,
+                  null
+                ],
+                "fixed_tendon_names": null,
+                "fixed_tendon_ids": [
+                  null,
+                  null,
+                  null
+                ],
+                "body_names": null,
+                "body_ids": [
+                  null,
+                  null,
+                  null
+                ],
+                "object_collection_names": null,
+                "object_collection_ids": [
+                  null,
+                  null,
+                  null
+                ],
+                "preserve_order": true
+              }
+            },
+            "scale": 0.05,
+            "clip": [
+              -2000.0,
+              2000.0
+            ],
+            "history": 6,
+            "noise": {
+              "func": "isaaclab.utils.noise.noise_model:uniform_noise",
+              "operation": "add",
+              "n_min": -1.5,
+              "n_max": 1.5
+            }
+          },
+          "last_action": {
+            "func": "last_action",
+            "params": {},
+            "scale": null,
+            "clip": [
+              -100.0,
+              100.0
+            ],
+            "history": 6,
+            "noise": null
+          },
+          "gait_phase": {
+            "func": "gait_observation",
+            "params": {},
+            "scale": null,
+            "clip": [
+              -100.0,
+              100.0
+            ],
+            "history": 6,
+            "noise": null
+          }
+        },
+        "enable_corruption": true,
+        "concatenate_terms": true
+      },
+      "critic": {
+        "terms": {
+          "velocity_commands": {
+            "func": "generated_commands",
+            "params": {
+              "command_name": "base_velocity"
+            },
+            "scale": [
+              2.0,
+              2.0,
+              0.25
+            ],
+            "clip": null,
+            "history": 1,
+            "noise": null
+          },
+          "base_ang_vel": {
+            "func": "base_ang_vel",
+            "params": {},
+            "scale": 0.25,
+            "clip": null,
+            "history": 1,
+            "noise": null
+          },
+          "projected_gravity": {
+            "func": "gravity",
+            "params": {},
+            "scale": null,
+            "clip": null,
+            "history": 1,
+            "noise": null
+          },
+          "joint_pos_rel": {
+            "func": "joint_position",
+            "params": {
+              "asset_cfg": {
+                "name": "robot",
+                "joint_names": [
+                  "FL_hip_joint",
+                  "FL_thigh_joint",
+                  "FL_calf_joint",
+                  "FR_hip_joint",
+                  "FR_thigh_joint",
+                  "FR_calf_joint",
+                  "RL_hip_joint",
+                  "RL_thigh_joint",
+                  "RL_calf_joint",
+                  "RR_hip_joint",
+                  "RR_thigh_joint",
+                  "RR_calf_joint",
+                  "FL_foot_joint",
+                  "FR_foot_joint",
+                  "RL_foot_joint",
+                  "RR_foot_joint"
+                ],
+                "joint_ids": [
+                  null,
+                  null,
+                  null
+                ],
+                "fixed_tendon_names": null,
+                "fixed_tendon_ids": [
+                  null,
+                  null,
+                  null
+                ],
+                "body_names": null,
+                "body_ids": [
+                  null,
+                  null,
+                  null
+                ],
+                "object_collection_names": null,
+                "object_collection_ids": [
+                  null,
+                  null,
+                  null
+                ],
+                "preserve_order": true
+              }
+            },
+            "scale": null,
+            "clip": null,
+            "history": 1,
+            "noise": null
+          },
+          "joint_vel_rel": {
+            "func": "joint_vel",
+            "params": {
+              "asset_cfg": {
+                "name": "robot",
+                "joint_names": [
+                  "FL_hip_joint",
+                  "FL_thigh_joint",
+                  "FL_calf_joint",
+                  "FR_hip_joint",
+                  "FR_thigh_joint",
+                  "FR_calf_joint",
+                  "RL_hip_joint",
+                  "RL_thigh_joint",
+                  "RL_calf_joint",
+                  "RR_hip_joint",
+                  "RR_thigh_joint",
+                  "RR_calf_joint",
+                  "FL_foot_joint",
+                  "FR_foot_joint",
+                  "RL_foot_joint",
+                  "RR_foot_joint"
+                ],
+                "joint_ids": [
+                  null,
+                  null,
+                  null
+                ],
+                "fixed_tendon_names": null,
+                "fixed_tendon_ids": [
+                  null,
+                  null,
+                  null
+                ],
+                "body_names": null,
+                "body_ids": [
+                  null,
+                  null,
+                  null
+                ],
+                "object_collection_names": null,
+                "object_collection_ids": [
+                  null,
+                  null,
+                  null
+                ],
+                "preserve_order": true
+              }
+            },
+            "scale": 0.05,
+            "clip": null,
+            "history": 1,
+            "noise": null
+          },
+          "last_action": {
+            "func": "last_action",
+            "params": {},
+            "scale": null,
+            "clip": null,
+            "history": 1,
+            "noise": null
+          },
+          "gait_phase": {
+            "func": "gait_observation",
+            "params": {},
+            "scale": null,
+            "clip": null,
+            "history": 1,
+            "noise": null
+          },
+          "base_lin_vel": {
+            "func": "base_lin_vel",
+            "params": {},
+            "scale": 2.0,
+            "clip": null,
+            "history": 1,
+            "noise": null
+          },
+          "height_measurements": {
+            "func": "height_observation",
+            "params": {},
+            "scale": null,
+            "clip": null,
+            "history": 1,
+            "noise": null
+          }
+        },
+        "enable_corruption": false,
+        "concatenate_terms": true
+      }
+    },
+    "actions": {
+      "leg_position": {
+        "asset_name": "robot",
+        "debug_vis": false,
+        "clip": null,
+        "joint_names": [
+          "FL_hip_joint",
+          "FL_thigh_joint",
+          "FL_calf_joint",
+          "FR_hip_joint",
+          "FR_thigh_joint",
+          "FR_calf_joint",
+          "RL_hip_joint",
+          "RL_thigh_joint",
+          "RL_calf_joint",
+          "RR_hip_joint",
+          "RR_thigh_joint",
+          "RR_calf_joint"
+        ],
+        "scale": {
+          "FL_hip_joint": 0.125,
+          "FL_thigh_joint": 0.25,
+          "FL_calf_joint": 0.25,
+          "FR_hip_joint": 0.125,
+          "FR_thigh_joint": 0.25,
+          "FR_calf_joint": 0.25,
+          "RL_hip_joint": 0.125,
+          "RL_thigh_joint": 0.25,
+          "RL_calf_joint": 0.25,
+          "RR_hip_joint": 0.125,
+          "RR_thigh_joint": 0.25,
+          "RR_calf_joint": 0.25
+        },
+        "offset": 0.0,
+        "preserve_order": true,
+        "use_default_offset": true
+      },
+      "wheel_velocity": {
+        "asset_name": "robot",
+        "debug_vis": false,
+        "clip": null,
+        "joint_names": [
+          "FL_foot_joint",
+          "FR_foot_joint",
+          "RL_foot_joint",
+          "RR_foot_joint"
+        ],
+        "scale": 0.25,
+        "offset": 0.0,
+        "preserve_order": true,
+        "use_default_offset": false
+      }
+    },
+    "commands": {
+      "base_velocity": {
+        "resampling_time_range": [
+          10.0,
+          10.0
+        ],
+        "debug_vis": false,
+        "cmd_kind": null,
+        "element_names": null,
+        "asset_name": "robot",
+        "heading_command": true,
+        "heading_control_stiffness": 0.5,
+        "rel_standing_envs": 0.2,
+        "rel_heading_envs": 1.0,
+        "ranges": {
+          "lin_vel_x": [
+            -1.6,
+            1.6
+          ],
+          "lin_vel_y": [
+            -0.75,
+            0.75
+          ],
+          "ang_vel_z": [
+            -1.5,
+            1.5
+          ],
+          "heading": [
+            -3.14,
+            3.14
+          ]
+        },
+        "vel_xy_success_threshold": 0.5,
+        "vel_yaw_success_threshold": 0.4,
+        "marker_pos_offset": [
+          0.0,
+          0.0,
+          0.5
+        ],
+        "goal_vel_visualizer_cfg": {
+          "prim_path": "/Visuals/Command/velocity_goal",
+          "markers": {
+            "arrow": {
+              "func": "isaaclab.sim.spawners.from_files.from_files:spawn_from_usd",
+              "visible": true,
+              "semantic_tags": null,
+              "copy_from_source": true,
+              "spawn_path": null,
+              "mass_props": null,
+              "deformable_props": null,
+              "volume_deformable_props": null,
+              "surface_deformable_props": null,
+              "mass_props_create_if_missing": false,
+              "rigid_props": null,
+              "collision_props": null,
+              "activate_contact_sensors": false,
+              "scale": [
+                0.5,
+                0.5,
+                0.5
+              ],
+              "articulation_props": null,
+              "articulation_props_create_if_missing": false,
+              "fix_root_link": null,
+              "fixed_tendons_props": null,
+              "spatial_tendons_props": null,
+              "joint_drive_props": null,
+              "joint_drive_props_create_if_missing": false,
+              "ensure_drives_exist": false,
+              "visual_material_path": "material",
+              "visual_material": {
+                "func": "isaaclab.sim.spawners.materials.visual_materials:spawn_preview_surface",
+                "visible": true,
+                "semantic_tags": null,
+                "copy_from_source": true,
+                "spawn_path": null,
+                "diffuse_color": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "emissive_color": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "roughness": 0.5,
+                "metallic": 0.0,
+                "opacity": 1.0
+              },
+              "visual_material_bindings": {},
+              "physics_material_path": "material",
+              "physics_material": null,
+              "usd_path": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.2/Isaac/Props/UIElements/arrow_x.usd",
+              "variants": null,
+              "make_uninstanceable": false
+            }
+          }
+        },
+        "current_vel_visualizer_cfg": {
+          "prim_path": "/Visuals/Command/velocity_current",
+          "markers": {
+            "arrow": {
+              "func": "isaaclab.sim.spawners.from_files.from_files:spawn_from_usd",
+              "visible": true,
+              "semantic_tags": null,
+              "copy_from_source": true,
+              "spawn_path": null,
+              "mass_props": null,
+              "deformable_props": null,
+              "volume_deformable_props": null,
+              "surface_deformable_props": null,
+              "mass_props_create_if_missing": false,
+              "rigid_props": null,
+              "collision_props": null,
+              "activate_contact_sensors": false,
+              "scale": [
+                0.5,
+                0.5,
+                0.5
+              ],
+              "articulation_props": null,
+              "articulation_props_create_if_missing": false,
+              "fix_root_link": null,
+              "fixed_tendons_props": null,
+              "spatial_tendons_props": null,
+              "joint_drive_props": null,
+              "joint_drive_props_create_if_missing": false,
+              "ensure_drives_exist": false,
+              "visual_material_path": "material",
+              "visual_material": {
+                "func": "isaaclab.sim.spawners.materials.visual_materials:spawn_preview_surface",
+                "visible": true,
+                "semantic_tags": null,
+                "copy_from_source": true,
+                "spawn_path": null,
+                "diffuse_color": [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "emissive_color": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "roughness": 0.5,
+                "metallic": 0.0,
+                "opacity": 1.0
+              },
+              "visual_material_bindings": {},
+              "physics_material_path": "material",
+              "physics_material": null,
+              "usd_path": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.2/Isaac/Props/UIElements/arrow_x.usd",
+              "variants": null,
+              "make_uninstanceable": false
+            }
+          }
+        },
+        "gym_compatibility": true,
+        "zero_vy_cmd_ratio": 0.6,
+        "zero_wz_cmd_ratio": 0.6,
+        "gait_frequency": 1.4,
+        "phi_contact": 0.5,
+        "gait_offset": 0.5,
+        "cdf_sigma": 0.05
+      }
+    },
+    "rewards": {
+      "tracking_lin_vel": {
+        "func": "tracking_lin_vel",
+        "params": {},
+        "weight": 1.5
+      },
+      "tracking_ang_vel": {
+        "func": "tracking_ang_vel",
+        "params": {},
+        "weight": 0.75
+      },
+      "lin_vel_z": {
+        "func": "lin_vel_z_l2",
+        "params": {},
+        "weight": -2.0
+      },
+      "ang_vel_xy": {
+        "func": "ang_vel_xy_l2",
+        "params": {},
+        "weight": -0.05
+      },
+      "base_height": {
+        "func": "base_height",
+        "params": {
+          "target_height": 0.4075
+        },
+        "weight": -1.0
+      },
+      "roll": {
+        "func": "roll",
+        "params": {},
+        "weight": -0.2
+      },
+      "gait_contact_slip": {
+        "func": "gait_contact_slip",
+        "params": {
+          "asset_cfg": {
+            "name": "robot",
+            "joint_names": null,
+            "joint_ids": [
+              null,
+              null,
+              null
+            ],
+            "fixed_tendon_names": null,
+            "fixed_tendon_ids": [
+              null,
+              null,
+              null
+            ],
+            "body_names": [
+              "FL_foot_link",
+              "FR_foot_link",
+              "RL_foot_link",
+              "RR_foot_link"
+            ],
+            "body_ids": [
+              null,
+              null,
+              null
+            ],
+            "object_collection_names": null,
+            "object_collection_ids": [
+              null,
+              null,
+              null
+            ],
+            "preserve_order": true
+          }
+        },
+        "weight": -0.2
+      },
+      "gait_swing_force": {
+        "func": "gait_swing_force",
+        "params": {
+          "sensor_cfg": {
+            "name": "contact_forces",
+            "joint_names": null,
+            "joint_ids": [
+              null,
+              null,
+              null
+            ],
+            "fixed_tendon_names": null,
+            "fixed_tendon_ids": [
+              null,
+              null,
+              null
+            ],
+            "body_names": [
+              "FL_foot_link",
+              "FR_foot_link",
+              "RL_foot_link",
+              "RR_foot_link"
+            ],
+            "body_ids": [
+              null,
+              null,
+              null
+            ],
+            "object_collection_names": null,
+            "object_collection_ids": [
+              null,
+              null,
+              null
+            ],
+            "preserve_order": true
+          }
+        },
+        "weight": -0.2
+      },
+      "dof_leg_vel": {
+        "func": "joint_vel_l2",
+        "params": {
+          "asset_cfg": {
+            "name": "robot",
+            "joint_names": [
+              "FL_hip_joint",
+              "FL_thigh_joint",
+              "FL_calf_joint",
+              "FR_hip_joint",
+              "FR_thigh_joint",
+              "FR_calf_joint",
+              "RL_hip_joint",
+              "RL_thigh_joint",
+              "RL_calf_joint",
+              "RR_hip_joint",
+              "RR_thigh_joint",
+              "RR_calf_joint"
+            ],
+            "joint_ids": [
+              null,
+              null,
+              null
+            ],
+            "fixed_tendon_names": null,
+            "fixed_tendon_ids": [
+              null,
+              null,
+              null
+            ],
+            "body_names": null,
+            "body_ids": [
+              null,
+              null,
+              null
+            ],
+            "object_collection_names": null,
+            "object_collection_ids": [
+              null,
+              null,
+              null
+            ],
+            "preserve_order": true
+          }
+        },
+        "weight": -0.0001
+      },
+      "dof_wheel_vel": {
+        "func": "joint_vel_l2",
+        "params": {
+          "asset_cfg": {
+            "name": "robot",
+            "joint_names": [
+              "FL_foot_joint",
+              "FR_foot_joint",
+              "RL_foot_joint",
+              "RR_foot_joint"
+            ],
+            "joint_ids": [
+              null,
+              null,
+              null
+            ],
+            "fixed_tendon_names": null,
+            "fixed_tendon_ids": [
+              null,
+              null,
+              null
+            ],
+            "body_names": null,
+            "body_ids": [
+              null,
+              null,
+              null
+            ],
+            "object_collection_names": null,
+            "object_collection_ids": [
+              null,
+              null,
+              null
+            ],
+            "preserve_order": true
+          }
+        },
+        "weight": -0.0001
+      },
+      "dof_leg_acc": {
+        "func": "joint_acceleration",
+        "params": {
+          "asset_cfg": {
+            "name": "robot",
+            "joint_names": [
+              "FL_hip_joint",
+              "FL_thigh_joint",
+              "FL_calf_joint",
+              "FR_hip_joint",
+              "FR_thigh_joint",
+              "FR_calf_joint",
+              "RL_hip_joint",
+              "RL_thigh_joint",
+              "RL_calf_joint",
+              "RR_hip_joint",
+              "RR_thigh_joint",
+              "RR_calf_joint"
+            ],
+            "joint_ids": [
+              null,
+              null,
+              null
+            ],
+            "fixed_tendon_names": null,
+            "fixed_tendon_ids": [
+              null,
+              null,
+              null
+            ],
+            "body_names": null,
+            "body_ids": [
+              null,
+              null,
+              null
+            ],
+            "object_collection_names": null,
+            "object_collection_ids": [
+              null,
+              null,
+              null
+            ],
+            "preserve_order": true
+          }
+        },
+        "weight": -2.5e-07
+      },
+      "dof_wheel_acc": {
+        "func": "joint_acceleration",
+        "params": {
+          "asset_cfg": {
+            "name": "robot",
+            "joint_names": [
+              "FL_foot_joint",
+              "FR_foot_joint",
+              "RL_foot_joint",
+              "RR_foot_joint"
+            ],
+            "joint_ids": [
+              null,
+              null,
+              null
+            ],
+            "fixed_tendon_names": null,
+            "fixed_tendon_ids": [
+              null,
+              null,
+              null
+            ],
+            "body_names": null,
+            "body_ids": [
+              null,
+              null,
+              null
+            ],
+            "object_collection_names": null,
+            "object_collection_ids": [
+              null,
+              null,
+              null
+            ],
+            "preserve_order": true
+          }
+        },
+        "weight": -2.5e-07
+      },
+      "leg_torques": {
+        "func": "commanded_torque",
+        "params": {
+          "asset_cfg": {
+            "name": "robot",
+            "joint_names": [
+              "FL_hip_joint",
+              "FL_thigh_joint",
+              "FL_calf_joint",
+              "FR_hip_joint",
+              "FR_thigh_joint",
+              "FR_calf_joint",
+              "RL_hip_joint",
+              "RL_thigh_joint",
+              "RL_calf_joint",
+              "RR_hip_joint",
+              "RR_thigh_joint",
+              "RR_calf_joint"
+            ],
+            "joint_ids": [
+              null,
+              null,
+              null
+            ],
+            "fixed_tendon_names": null,
+            "fixed_tendon_ids": [
+              null,
+              null,
+              null
+            ],
+            "body_names": null,
+            "body_ids": [
+              null,
+              null,
+              null
+            ],
+            "object_collection_names": null,
+            "object_collection_ids": [
+              null,
+              null,
+              null
+            ],
+            "preserve_order": true
+          }
+        },
+        "weight": -1e-05
+      },
+      "wheel_torques": {
+        "func": "commanded_torque",
+        "params": {
+          "asset_cfg": {
+            "name": "robot",
+            "joint_names": [
+              "FL_foot_joint",
+              "FR_foot_joint",
+              "RL_foot_joint",
+              "RR_foot_joint"
+            ],
+            "joint_ids": [
+              null,
+              null,
+              null
+            ],
+            "fixed_tendon_names": null,
+            "fixed_tendon_ids": [
+              null,
+              null,
+              null
+            ],
+            "body_names": null,
+            "body_ids": [
+              null,
+              null,
+              null
+            ],
+            "object_collection_names": null,
+            "object_collection_ids": [
+              null,
+              null,
+              null
+            ],
+            "preserve_order": true
+          }
+        },
+        "weight": -0.0005
+      },
+      "leg_power": {
+        "func": "positive_power",
+        "params": {
+          "asset_cfg": {
+            "name": "robot",
+            "joint_names": [
+              "FL_hip_joint",
+              "FL_thigh_joint",
+              "FL_calf_joint",
+              "FR_hip_joint",
+              "FR_thigh_joint",
+              "FR_calf_joint",
+              "RL_hip_joint",
+              "RL_thigh_joint",
+              "RL_calf_joint",
+              "RR_hip_joint",
+              "RR_thigh_joint",
+              "RR_calf_joint"
+            ],
+            "joint_ids": [
+              null,
+              null,
+              null
+            ],
+            "fixed_tendon_names": null,
+            "fixed_tendon_ids": [
+              null,
+              null,
+              null
+            ],
+            "body_names": null,
+            "body_ids": [
+              null,
+              null,
+              null
+            ],
+            "object_collection_names": null,
+            "object_collection_ids": [
+              null,
+              null,
+              null
+            ],
+            "preserve_order": true
+          }
+        },
+        "weight": -0.0002
+      },
+      "wheel_power": {
+        "func": "positive_power",
+        "params": {
+          "asset_cfg": {
+            "name": "robot",
+            "joint_names": [
+              "FL_foot_joint",
+              "FR_foot_joint",
+              "RL_foot_joint",
+              "RR_foot_joint"
+            ],
+            "joint_ids": [
+              null,
+              null,
+              null
+            ],
+            "fixed_tendon_names": null,
+            "fixed_tendon_ids": [
+              null,
+              null,
+              null
+            ],
+            "body_names": null,
+            "body_ids": [
+              null,
+              null,
+              null
+            ],
+            "object_collection_names": null,
+            "object_collection_ids": [
+              null,
+              null,
+              null
+            ],
+            "preserve_order": true
+          }
+        },
+        "weight": -0.001
+      },
+      "leg_action_rate": {
+        "func": "action_change",
+        "params": {
+          "start": 0,
+          "end": 12
+        },
+        "weight": -0.04
+      },
+      "wheel_action_rate": {
+        "func": "action_change",
+        "params": {
+          "start": 12,
+          "end": 16
+        },
+        "weight": -0.2
+      },
+      "collision": {
+        "func": "gym_collision",
+        "params": {
+          "threshold": 0.1,
+          "sensor_cfg": {
+            "name": "contact_forces",
+            "joint_names": null,
+            "joint_ids": [
+              null,
+              null,
+              null
+            ],
+            "fixed_tendon_names": null,
+            "fixed_tendon_ids": [
+              null,
+              null,
+              null
+            ],
+            "body_names": [
+              "base_link",
+              ".*_thigh_link",
+              ".*_calf_link"
+            ],
+            "body_ids": [
+              null,
+              null,
+              null
+            ],
+            "object_collection_names": null,
+            "object_collection_ids": [
+              null,
+              null,
+              null
+            ],
+            "preserve_order": false
+          }
+        },
+        "weight": -1.0
+      },
+      "cbf_lower_limits": {
+        "func": "cbf_limits",
+        "params": {
+          "asset_cfg": {
+            "name": "robot",
+            "joint_names": [
+              "FL_hip_joint",
+              "FL_thigh_joint",
+              "FL_calf_joint",
+              "FR_hip_joint",
+              "FR_thigh_joint",
+              "FR_calf_joint",
+              "RL_hip_joint",
+              "RL_thigh_joint",
+              "RL_calf_joint",
+              "RR_hip_joint",
+              "RR_thigh_joint",
+              "RR_calf_joint",
+              "FL_foot_joint",
+              "FR_foot_joint",
+              "RL_foot_joint",
+              "RR_foot_joint"
+            ],
+            "joint_ids": [
+              null,
+              null,
+              null
+            ],
+            "fixed_tendon_names": null,
+            "fixed_tendon_ids": [
+              null,
+              null,
+              null
+            ],
+            "body_names": null,
+            "body_ids": [
+              null,
+              null,
+              null
+            ],
+            "object_collection_names": null,
+            "object_collection_ids": [
+              null,
+              null,
+              null
+            ],
+            "preserve_order": true
+          }
+        },
+        "weight": -0.05
+      },
+      "cbf_upper_limits": {
+        "func": "cbf_limits",
+        "params": {
+          "asset_cfg": {
+            "name": "robot",
+            "joint_names": [
+              "FL_hip_joint",
+              "FL_thigh_joint",
+              "FL_calf_joint",
+              "FR_hip_joint",
+              "FR_thigh_joint",
+              "FR_calf_joint",
+              "RL_hip_joint",
+              "RL_thigh_joint",
+              "RL_calf_joint",
+              "RR_hip_joint",
+              "RR_thigh_joint",
+              "RR_calf_joint",
+              "FL_foot_joint",
+              "FR_foot_joint",
+              "RL_foot_joint",
+              "RR_foot_joint"
+            ],
+            "joint_ids": [
+              null,
+              null,
+              null
+            ],
+            "fixed_tendon_names": null,
+            "fixed_tendon_ids": [
+              null,
+              null,
+              null
+            ],
+            "body_names": null,
+            "body_ids": [
+              null,
+              null,
+              null
+            ],
+            "object_collection_names": null,
+            "object_collection_ids": [
+              null,
+              null,
+              null
+            ],
+            "preserve_order": true
+          },
+          "upper": true
+        },
+        "weight": -0.05
+      },
+      "heading_hip_pos": {
+        "func": "heading_hip_pos",
+        "params": {
+          "asset_cfg": {
+            "name": "robot",
+            "joint_names": ".*_hip_joint",
+            "joint_ids": [
+              null,
+              null,
+              null
+            ],
+            "fixed_tendon_names": null,
+            "fixed_tendon_ids": [
+              null,
+              null,
+              null
+            ],
+            "body_names": null,
+            "body_ids": [
+              null,
+              null,
+              null
+            ],
+            "object_collection_names": null,
+            "object_collection_ids": [
+              null,
+              null,
+              null
+            ],
+            "preserve_order": false
+          }
+        },
+        "weight": -0.2
+      },
+      "stand_still": {
+        "func": "stand_still",
+        "params": {
+          "asset_cfg": {
+            "name": "robot",
+            "joint_names": [
+              "FL_hip_joint",
+              "FL_thigh_joint",
+              "FL_calf_joint",
+              "FR_hip_joint",
+              "FR_thigh_joint",
+              "FR_calf_joint",
+              "RL_hip_joint",
+              "RL_thigh_joint",
+              "RL_calf_joint",
+              "RR_hip_joint",
+              "RR_thigh_joint",
+              "RR_calf_joint"
+            ],
+            "joint_ids": [
+              null,
+              null,
+              null
+            ],
+            "fixed_tendon_names": null,
+            "fixed_tendon_ids": [
+              null,
+              null,
+              null
+            ],
+            "body_names": null,
+            "body_ids": [
+              null,
+              null,
+              null
+            ],
+            "object_collection_names": null,
+            "object_collection_ids": [
+              null,
+              null,
+              null
+            ],
+            "preserve_order": true
+          }
+        },
+        "weight": -1.0
+      },
+      "foot_right_below_thigh": {
+        "func": "foot_right_below_thigh",
+        "params": {
+          "asset_cfg": {
+            "name": "robot",
+            "joint_names": null,
+            "joint_ids": [
+              null,
+              null,
+              null
+            ],
+            "fixed_tendon_names": null,
+            "fixed_tendon_ids": [
+              null,
+              null,
+              null
+            ],
+            "body_names": [
+              "FL_foot_link",
+              "FR_foot_link",
+              "RL_foot_link",
+              "RR_foot_link",
+              "FL_thigh_link",
+              "FR_thigh_link",
+              "RL_thigh_link",
+              "RR_thigh_link"
+            ],
+            "body_ids": [
+              null,
+              null,
+              null
+            ],
+            "object_collection_names": null,
+            "object_collection_ids": [
+              null,
+              null,
+              null
+            ],
+            "preserve_order": true
+          }
+        },
+        "weight": -0.5
+      },
+      "stumble": {
+        "func": "stumble",
+        "params": {
+          "sensor_cfg": {
+            "name": "contact_forces",
+            "joint_names": null,
+            "joint_ids": [
+              null,
+              null,
+              null
+            ],
+            "fixed_tendon_names": null,
+            "fixed_tendon_ids": [
+              null,
+              null,
+              null
+            ],
+            "body_names": [
+              "FL_foot_link",
+              "FR_foot_link",
+              "RL_foot_link",
+              "RR_foot_link"
+            ],
+            "body_ids": [
+              null,
+              null,
+              null
+            ],
+            "object_collection_names": null,
+            "object_collection_ids": [
+              null,
+              null,
+              null
+            ],
+            "preserve_order": true
+          }
+        },
+        "weight": -0.8
+      },
+      "tiptoe_L2": {
+        "func": "tiptoe_L2",
+        "params": {
+          "sensor_cfg": {
+            "name": "contact_forces",
+            "joint_names": null,
+            "joint_ids": [
+              null,
+              null,
+              null
+            ],
+            "fixed_tendon_names": null,
+            "fixed_tendon_ids": [
+              null,
+              null,
+              null
+            ],
+            "body_names": [
+              "FL_foot_link",
+              "FR_foot_link",
+              "RL_foot_link",
+              "RR_foot_link"
+            ],
+            "body_ids": [
+              null,
+              null,
+              null
+            ],
+            "object_collection_names": null,
+            "object_collection_ids": [
+              null,
+              null,
+              null
+            ],
+            "preserve_order": true
+          }
+        },
+        "weight": -0.1
+      },
+      "wheel_brake": {
+        "func": "wheel_brake",
+        "params": {
+          "asset_cfg": {
+            "name": "robot",
+            "joint_names": [
+              "FL_foot_joint",
+              "FR_foot_joint",
+              "RL_foot_joint",
+              "RR_foot_joint"
+            ],
+            "joint_ids": [
+              null,
+              null,
+              null
+            ],
+            "fixed_tendon_names": null,
+            "fixed_tendon_ids": [
+              null,
+              null,
+              null
+            ],
+            "body_names": null,
+            "body_ids": [
+              null,
+              null,
+              null
+            ],
+            "object_collection_names": null,
+            "object_collection_ids": [
+              null,
+              null,
+              null
+            ],
+            "preserve_order": true
+          }
+        },
+        "weight": -0.005
+      },
+      "gait_swing_height": null
+    },
+    "events": {
+      "physics_material": {
+        "func": "gym_randomize_material",
+        "params": {
+          "asset_cfg": {
+            "name": "robot",
+            "joint_names": null,
+            "joint_ids": [
+              null,
+              null,
+              null
+            ],
+            "fixed_tendon_names": null,
+            "fixed_tendon_ids": [
+              null,
+              null,
+              null
+            ],
+            "body_names": ".*",
+            "body_ids": [
+              null,
+              null,
+              null
+            ],
+            "object_collection_names": null,
+            "object_collection_ids": [
+              null,
+              null,
+              null
+            ],
+            "preserve_order": false
+          },
+          "static_friction_range": [
+            0.4,
+            1.25
+          ],
+          "dynamic_friction_range": [
+            0.4,
+            1.25
+          ],
+          "restitution_range": [
+            0.1,
+            1.0
+          ],
+          "num_buckets": 64
+        },
+        "mode": "startup",
+        "interval_range_s": null,
+        "is_global_time": false,
+        "resample_interval_on_reset": true,
+        "min_step_count_between_reset": 0
+      },
+      "base_mass": {
+        "func": "randomize_rigid_body_mass",
+        "params": {
+          "asset_cfg": {
+            "name": "robot",
+            "joint_names": null,
+            "joint_ids": [
+              null,
+              null,
+              null
+            ],
+            "fixed_tendon_names": null,
+            "fixed_tendon_ids": [
+              null,
+              null,
+              null
+            ],
+            "body_names": "base_link",
+            "body_ids": [
+              null,
+              null,
+              null
+            ],
+            "object_collection_names": null,
+            "object_collection_ids": [
+              null,
+              null,
+              null
+            ],
+            "preserve_order": false
+          },
+          "mass_distribution_params": [
+            -2.0,
+            2.0
+          ],
+          "operation": "add"
+        },
+        "mode": "startup",
+        "interval_range_s": null,
+        "is_global_time": false,
+        "resample_interval_on_reset": true,
+        "min_step_count_between_reset": 0
+      },
+      "link_mass": {
+        "func": "randomize_rigid_body_mass",
+        "params": {
+          "asset_cfg": {
+            "name": "robot",
+            "joint_names": null,
+            "joint_ids": [
+              null,
+              null,
+              null
+            ],
+            "fixed_tendon_names": null,
+            "fixed_tendon_ids": [
+              null,
+              null,
+              null
+            ],
+            "body_names": "(?!base_link$).*",
+            "body_ids": [
+              null,
+              null,
+              null
+            ],
+            "object_collection_names": null,
+            "object_collection_ids": [
+              null,
+              null,
+              null
+            ],
+            "preserve_order": false
+          },
+          "mass_distribution_params": [
+            0.8,
+            1.2
+          ],
+          "operation": "scale"
+        },
+        "mode": "startup",
+        "interval_range_s": null,
+        "is_global_time": false,
+        "resample_interval_on_reset": true,
+        "min_step_count_between_reset": 0
+      },
+      "base_com": {
+        "func": "randomize_rigid_body_com",
+        "params": {
+          "asset_cfg": {
+            "name": "robot",
+            "joint_names": null,
+            "joint_ids": [
+              null,
+              null,
+              null
+            ],
+            "fixed_tendon_names": null,
+            "fixed_tendon_ids": [
+              null,
+              null,
+              null
+            ],
+            "body_names": "base_link",
+            "body_ids": [
+              null,
+              null,
+              null
+            ],
+            "object_collection_names": null,
+            "object_collection_ids": [
+              null,
+              null,
+              null
+            ],
+            "preserve_order": false
+          },
+          "com_range": {
+            "x": [
+              -0.02,
+              0.02
+            ],
+            "y": [
+              -0.02,
+              0.02
+            ],
+            "z": [
+              -0.03,
+              0.03
+            ]
+          }
+        },
+        "mode": "startup",
+        "interval_range_s": null,
+        "is_global_time": false,
+        "resample_interval_on_reset": true,
+        "min_step_count_between_reset": 0
+      },
+      "reset_base": {
+        "func": "reset_root_state_uniform",
+        "params": {
+          "pose_range": {
+            "x": [
+              -1.0,
+              1.0
+            ],
+            "y": [
+              -1.0,
+              1.0
+            ]
+          },
+          "velocity_range": {
+            "x": [
+              -0.5,
+              0.5
+            ],
+            "y": [
+              -0.5,
+              0.5
+            ],
+            "z": [
+              -0.5,
+              0.5
+            ],
+            "roll": [
+              -0.5,
+              0.5
+            ],
+            "pitch": [
+              -0.5,
+              0.5
+            ],
+            "yaw": [
+              -0.5,
+              0.5
+            ]
+          }
+        },
+        "mode": "reset",
+        "interval_range_s": null,
+        "is_global_time": false,
+        "resample_interval_on_reset": true,
+        "min_step_count_between_reset": 0
+      },
+      "reset_joints": {
+        "func": "reset_joints_by_scale",
+        "params": {
+          "position_range": [
+            0.5,
+            1.5
+          ],
+          "velocity_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "mode": "reset",
+        "interval_range_s": null,
+        "is_global_time": false,
+        "resample_interval_on_reset": true,
+        "min_step_count_between_reset": 0
+      },
+      "actuator_gains": {
+        "func": "randomize_actuator_gains",
+        "params": {
+          "asset_cfg": {
+            "name": "robot",
+            "joint_names": [
+              "FL_hip_joint",
+              "FL_thigh_joint",
+              "FL_calf_joint",
+              "FR_hip_joint",
+              "FR_thigh_joint",
+              "FR_calf_joint",
+              "RL_hip_joint",
+              "RL_thigh_joint",
+              "RL_calf_joint",
+              "RR_hip_joint",
+              "RR_thigh_joint",
+              "RR_calf_joint",
+              "FL_foot_joint",
+              "FR_foot_joint",
+              "RL_foot_joint",
+              "RR_foot_joint"
+            ],
+            "joint_ids": [
+              null,
+              null,
+              null
+            ],
+            "fixed_tendon_names": null,
+            "fixed_tendon_ids": [
+              null,
+              null,
+              null
+            ],
+            "body_names": null,
+            "body_ids": [
+              null,
+              null,
+              null
+            ],
+            "object_collection_names": null,
+            "object_collection_ids": [
+              null,
+              null,
+              null
+            ],
+            "preserve_order": true
+          },
+          "stiffness_distribution_params": [
+            0.8,
+            1.2
+          ],
+          "damping_distribution_params": [
+            0.8,
+            1.2
+          ],
+          "operation": "scale"
+        },
+        "mode": "reset",
+        "interval_range_s": null,
+        "is_global_time": false,
+        "resample_interval_on_reset": true,
+        "min_step_count_between_reset": 0
+      },
+      "push_robot": {
+        "func": "gym_push_by_setting_velocity",
+        "params": {
+          "velocity_range": {
+            "x": [
+              -1.0,
+              1.0
+            ],
+            "y": [
+              -1.0,
+              1.0
+            ]
+          }
+        },
+        "mode": "interval",
+        "interval_range_s": [
+          15.0,
+          15.0
+        ],
+        "is_global_time": true,
+        "resample_interval_on_reset": true,
+        "min_step_count_between_reset": 0
+      }
+    },
+    "terminations": {
+      "time_out": {
+        "func": "gym_time_out",
+        "params": {},
+        "time_out": true
+      },
+      "base_contact": {
+        "func": "gym_base_contact",
+        "params": {
+          "threshold": 1.0,
+          "sensor_cfg": {
+            "name": "contact_forces",
+            "joint_names": null,
+            "joint_ids": [
+              null,
+              null,
+              null
+            ],
+            "fixed_tendon_names": null,
+            "fixed_tendon_ids": [
+              null,
+              null,
+              null
+            ],
+            "body_names": "base_link",
+            "body_ids": [
+              null,
+              null,
+              null
+            ],
+            "object_collection_names": null,
+            "object_collection_ids": [
+              null,
+              null,
+              null
+            ],
+            "preserve_order": false
+          }
+        },
+        "time_out": false
+      },
+      "below_terrain": {
+        "func": "below_terrain",
+        "params": {},
+        "time_out": false
+      },
+      "terrain_boundary": {
+        "func": "terrain_boundary",
+        "params": {},
+        "time_out": true
+      }
+    },
+    "curriculum": {
+      "terrain_levels": {
+        "func": "terrain_levels_vel",
+        "params": {}
+      }
+    }
+  },
+  "physics": {
+    "launcher_type": null,
+    "deterministic": false,
+    "num_substeps": 1,
+    "collision_decimation": 0,
+    "debug_mode": false,
+    "use_cuda_graph": true,
+    "deterministic_mode": "not_guaranteed",
+    "solver_cfg": {
+      "solver_type": "mujoco_warp",
+      "njmax": 1024,
+      "nconmax": 128,
+      "iterations": 100,
+      "ls_iterations": 50,
+      "solver": "newton",
+      "integrator": "implicitfast",
+      "use_mujoco_cpu": false,
+      "disable_contacts": false,
+      "disable_sensors": false,
+      "default_actuator_gear": null,
+      "actuator_gears": null,
+      "update_data_interval": 1,
+      "save_to_mjcf": null,
+      "impratio": 1,
+      "cone": "pyramidal",
+      "ccd_iterations": 35,
+      "enable_multiccd": false,
+      "ls_parallel": false,
+      "use_mujoco_contacts": false,
+      "tolerance": 1e-06
+    },
+    "soft_contact_cfg": null,
+    "collision_cfg": {
+      "broad_phase": "explicit",
+      "reduce_contacts": true,
+      "rigid_contact_max": null,
+      "max_triangle_pairs": 4194304,
+      "soft_contact_max": null,
+      "soft_contact_margin": 0.01,
+      "enable_rigid_soft_full_surface_contact": false,
+      "requires_grad": null,
+      "sdf_hydroelastic_config": null
+    },
+    "default_shape_cfg": {
+      "margin": 0.0,
+      "gap": 0.01,
+      "ke": 2500.0,
+      "kd": 100.0,
+      "mu": 1.0
+    },
+    "load_visual_shapes": null,
+    "bvh_constructor_geometry": "cubql",
+    "bvh_constructor_scene": "sah",
+    "bvh_constructor_gaussian": "cubql"
+  }
+}

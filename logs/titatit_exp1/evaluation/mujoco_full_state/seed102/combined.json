@@ -1,0 +1,2811 @@
+{
+  "policy": "/home/aiseon/robot_rl/surpermimic/surpermimic-loco-lib/logs/titatit_exp1/evaluation/mujoco_full_state/exported/surpermimic_policy.pt",
+  "history_layout": "walking",
+  "simulated_seconds": 4.499999999999726,
+  "command": [
+    0.6000000238418579,
+    0.20000000298023224,
+    0.5
+  ],
+  "delay_steps": 0,
+  "min_base_height": 0.3830030429012396,
+  "final_base_height": 0.4096383174762082,
+  "mean_body_velocity": [
+    0.5369577002200058,
+    0.11353356898544531,
+    -0.0019300286638106298
+  ],
+  "max_abs_torque": 43.27915083092904,
+  "warning_counts": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "terrain": {
+    "type": "rough_flat",
+    "difficulty": 0.3,
+    "seed": 102,
+    "horizontal_scale": 0.05,
+    "vertical_scale": 0.005,
+    "extent": [
+      -3.975,
+      3.975,
+      -3.975,
+      3.975
+    ],
+    "layout": [
+      [
+        "rough_flat"
+      ]
+    ],
+    "height_range": [
+      -0.03,
+      0.03
+    ]
+  },
+  "resets": 0,
+  "control_samples": 225,
+  "total_simulated_seconds": 4.5,
+  "mean_command": [
+    0.6000000238418579,
+    0.20000000298023224,
+    0.5
+  ],
+  "tracking_mae": [
+    0.07100836148106186,
+    0.08692246361236232,
+    0.07356721373159808
+  ],
+  "tracking_rmse": [
+    0.14814385968937718,
+    0.09800917421065672,
+    0.09983168673945886
+  ],
+  "tracking_order": [
+    "vx",
+    "vy",
+    "wz"
+  ],
+  "min_base_height_above_terrain": 0.38946764828576136,
+  "max_tilt_degrees": 5.402228092760591,
+  "posture_failure": false,
+  "posture_failure_rule": "diagnostic only: base origin height above terrain <0.2m or tilt >70deg; not training contact-force termination",
+  "evaluation": {
+    "warmup_seconds": 1.5,
+    "measured_seconds": 2.999999999999891,
+    "tracking_mae": [
+      0.031855594656716016,
+      0.09030477402895298,
+      0.06363171792230876
+    ],
+    "tracking_rmse": [
+      0.038107875290268975,
+      0.098506422705476,
+      0.08268120065574928
+    ],
+    "tracking_order": [
+      "vx",
+      "vy",
+      "wz"
+    ],
+    "undesirable_contact_seconds": 0.0,
+    "undesirable_contact_fraction": 0.0,
+    "undesirable_contact_events": 0,
+    "base_contact_seconds_above_1N": 0.0,
+    "peak_undesirable_body_net_force_N": 0.0,
+    "mean_absolute_mechanical_power_W": 98.95790574969952,
+    "mean_squared_action_change": 0.5817575731376807,
+    "reward_component_integrals": {
+      "tracking_lin_vel": 4.305935390224253,
+      "tracking_ang_vel": 2.1909027590892447,
+      "lin_vel_z": -0.019801705870288195,
+      "ang_vel_xy": -0.011845187900016632,
+      "base_height": -0.018998143741794964,
+      "roll": -0.010109451078126133,
+      "gait_contact_slip": -0.009333722291138534,
+      "gait_swing_force": -0.9836323552946589,
+      "dof_leg_vel": -0.0041727551577759115,
+      "dof_wheel_vel": -0.05417062527363387,
+      "dof_leg_acc": -0.007102178628097794,
+      "dof_wheel_acc": -0.00589103936879986,
+      "leg_torques": -0.06169583450985136,
+      "wheel_torques": -0.014779084828634041,
+      "leg_power": -0.02589562460667312,
+      "wheel_power": -0.04152179734701096,
+      "leg_action_rate": -0.06712826944887638,
+      "wheel_action_rate": -0.013413185680401507,
+      "collision": 0.0,
+      "cbf_lower_limits": 0.0,
+      "cbf_upper_limits": -0.0047365926470027825,
+      "heading_hip_pos": -0.040438850889639354,
+      "stand_still": 0.0,
+      "foot_right_below_thigh": 0.0,
+      "stumble": 0.0,
+      "tiptoe_L2": -0.0037775248770612058,
+      "wheel_brake": 0.0
+    },
+    "reward_component_mean_rates": {
+      "tracking_lin_vel": 1.4353117967414166,
+      "tracking_ang_vel": 0.7303009196964143,
+      "lin_vel_z": -0.006600568623429393,
+      "ang_vel_xy": -0.003948395966672208,
+      "base_height": -0.0063327145805983165,
+      "roll": -0.0033698170260420416,
+      "gait_contact_slip": -0.0031112407637128425,
+      "gait_swing_force": -0.32787745176488603,
+      "dof_leg_vel": -0.0013909183859253029,
+      "dof_wheel_vel": -0.018056875091211278,
+      "dof_leg_acc": -0.002367392876032596,
+      "dof_wheel_acc": -0.001963679789599952,
+      "leg_torques": -0.02056527816995044,
+      "wheel_torques": -0.004926361609544677,
+      "leg_power": -0.008631874868891033,
+      "wheel_power": -0.01384059911567031,
+      "leg_action_rate": -0.022376089816292112,
+      "wheel_action_rate": -0.004471061893467166,
+      "collision": 0.0,
+      "cbf_lower_limits": 0.0,
+      "cbf_upper_limits": -0.001578864215667593,
+      "heading_hip_pos": -0.013479616963213108,
+      "stand_still": 0.0,
+      "foot_right_below_thigh": 0.0,
+      "stumble": 0.0,
+      "tiptoe_L2": -0.001259174959020401,
+      "wheel_brake": 0.0
+    },
+    "collision_reward_integral": -0.0,
+    "full_reward_return": 5.0983942198740175,
+    "full_reward_mean_rate": 1.6994647399580045,
+    "full_reward_unclipped_return": 5.0983942198740175,
+    "non_task_return": -1.3984439294394804,
+    "non_task_mean_rate": -0.4661479764798264,
+    "excluded_task_terms": [
+      "tracking_lin_vel",
+      "tracking_ang_vel"
+    ],
+    "scored_seconds": 3.000000000000002,
+    "reward_scope": "All configured D5W terms, post-control state; full sum uses training positive clipping, non-task sum is unclipped and contains collision exactly once. Score equality across simulators is not guaranteed.",
+    "contact_rule": "Net world force per body; base/thigh/calf >0.1N for collision, base >1N for failure exposure. Wheel-ground contact excluded; self-contact included. Events are aggregate rising edges; no automatic termination.",
+    "protocol": "Deterministic policy, nominal MuJoCo model; fixed seed/terrain/commands required for comparison. Warmup applies to this evaluation section only.",
+    "reward_profile": "rough",
+    "limitations": [
+      "MuJoCo contact solver/forces and heightfield triangles differ from training collision pipeline.",
+      "187-point yaw-only integer height lookup on generated grid; custom XML uses static downward rays.",
+      "Soft limits derive from deployment MJCF; verify robot limits against the exported training model.",
+      "No training randomization, curriculum, heading controller or command resampling. Fixed command test.",
+      "Non-task removes only tracking_lin_vel and tracking_ang_vel; gait shaping remains included.",
+      "Training log episode return is not directly comparable to post-warmup or unequal-duration rollout scores."
+    ]
+  },
+  "reward_definition": {
+    "weights": {
+      "tracking_lin_vel": 1.5,
+      "tracking_ang_vel": 0.75,
+      "lin_vel_z": -2.0,
+      "ang_vel_xy": -0.05,
+      "base_height": -1.0,
+      "roll": -0.2,
+      "gait_contact_slip": -0.2,
+      "gait_swing_force": -0.2,
+      "dof_leg_vel": -0.0001,
+      "dof_wheel_vel": -0.0001,
+      "dof_leg_acc": -2.5e-07,
+      "dof_wheel_acc": -2.5e-07,
+      "leg_torques": -1e-05,
+      "wheel_torques": -0.0005,
+      "leg_power": -0.0002,
+      "wheel_power": -0.001,
+      "leg_action_rate": -0.04,
+      "wheel_action_rate": -0.2,
+      "collision": -1.0,
+      "cbf_lower_limits": -0.05,
+      "cbf_upper_limits": -0.05,
+      "heading_hip_pos": -0.2,
+      "stand_still": -1.0,
+      "foot_right_below_thigh": -0.5,
+      "stumble": -0.8,
+      "tiptoe_L2": -0.1,
+      "wheel_brake": -0.005
+    },
+    "target_height": 0.4075,
+    "collision_threshold": 0.1,
+    "soft_limit_factor": 0.9,
+    "cdf_sigma": 0.05,
+    "only_positive_rewards": true,
+    "source": "/home/aiseon/robot_rl/surpermimic/surpermimic-loco-lib/logs/titatit_exp1/seed1_full_state/env.yaml",
+    "signature": "931a218b44cd09a5c2a21b35a4d31abd3373aeaa3b3b1519a20fa06f65cb89c1"
+  },
+  "control_protocol": {
+    "observation": "blind proprioceptive 366D; no terrain/camera input",
+    "physics_dt": 0.002,
+    "control_dt": 0.02,
+    "config": {
+      "xml_path": "scene.xml",
+      "simulation_dt": 0.002,
+      "control_decimation": 10,
+      "obs_history_length": 6,
+      "initial_pos": [
+        0,
+        0,
+        0.5
+      ],
+      "default_joint_pos": [
+        -0.03999999910593033,
+        0.7028999924659729,
+        -1.4056999683380127,
+        0.03999999910593033,
+        0.7028999924659729,
+        -1.4056999683380127,
+        -0.03999999910593033,
+        -0.7028999924659729,
+        1.4056999683380127,
+        0.03999999910593033,
+        -0.7028999924659729,
+        1.4056999683380127,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "leg_position_scale": [
+        0.125,
+        0.25,
+        0.25,
+        0.125,
+        0.25,
+        0.25,
+        0.125,
+        0.25,
+        0.25,
+        0.125,
+        0.25,
+        0.25
+      ],
+      "wheel_action_mode": "pd_offset",
+      "wheel_position_offset_scale": 0.25,
+      "action_clip": 10.0,
+      "leg_kp": 60.0,
+      "leg_kd": 1.5,
+      "wheel_kp": 10.0,
+      "wheel_kd": 0.5,
+      "effort_limits": [
+        55.0,
+        10.0
+      ],
+      "base_height_target": 0.4075,
+      "gait_frequency": 1.4,
+      "gait_offset": 0.5,
+      "phi_contact": 0.5,
+      "command_ranges": {
+        "vx": [
+          -1.6,
+          1.6
+        ],
+        "vy": [
+          -0.75,
+          0.75
+        ],
+        "wz": [
+          -1.5,
+          1.5
+        ]
+      }
+    },
+    "seed": 102,
+    "requested_duration": 4.5,
+    "exploration": false
+  },
+  "rollout_scores_including_warmup": {
+    "full_return": 7.253899381749112,
+    "full_unclipped_return": 7.047671070225086,
+    "non_task_return": -2.4238690860942773
+  },
+  "failure": {
+    "occurred": false,
+    "reason": null,
+    "first_time_seconds": null,
+    "terminate_on_failure": true
+  },
+  "course": {
+    "start_position": [
+      0.0,
+      0.0,
+      0.4975
+    ],
+    "start_yaw": 0.0,
+    "required_progress_m": null,
+    "final_forward_progress_m": 0.2055310630851609,
+    "max_forward_progress_m": 0.7308139855454467,
+    "ground_height_change_m": 0.0034212292041951183,
+    "max_ground_rise_m": 0.022245616256252407,
+    "max_ground_drop_m": -0.024758886730591307,
+    "final_position": [
+      0.2055310630851609,
+      2.00820293524618,
+      0.4096383174762082
+    ],
+    "completed": false,
+    "completion_rule": "Final forward progress >= goal, no base/below-terrain/map failure, tilt never >=70deg and >=2 wheels contacting at finish; no automatic terrain type certification."
+  },
+  "trajectory": [
+    {
+      "time": 0.02,
+      "position": [
+        0.0011157089599476203,
+        0.0002457474875279625,
+        0.4969900144554686
+      ],
+      "ground_height": -0.002573724246258351,
+      "tilt_degrees": 0.48159409637396583,
+      "wheel_contacts": 0
+    },
+    {
+      "time": 0.04,
+      "position": [
+        0.0032649816711956534,
+        0.0006097082102408185,
+        0.4931223435665715
+      ],
+      "ground_height": -0.002682912463072213,
+      "tilt_degrees": 1.529107097251756,
+      "wheel_contacts": 0
+    },
+    {
+      "time": 0.06,
+      "position": [
+        0.00488256152718897,
+        0.001012986071249417,
+        0.4849833756793865
+      ],
+      "ground_height": -0.0028038958213748803,
+      "tilt_degrees": 2.623990884194383,
+      "wheel_contacts": 0
+    },
+    {
+      "time": 0.08,
+      "position": [
+        0.005059552358660261,
+        0.0015798415966881978,
+        0.4724392113262762
+      ],
+      "ground_height": -0.0029739524790065278,
+      "tilt_degrees": 3.300076613473619,
+      "wheel_contacts": 0
+    },
+    {
+      "time": 0.1,
+      "position": [
+        0.003984721535510953,
+        0.0021890594105314592,
+        0.45584157925922086
+      ],
+      "ground_height": -0.0031567178231594537,
+      "tilt_degrees": 3.0727039360627812,
+      "wheel_contacts": 1
+    },
+    {
+      "time": 0.12,
+      "position": [
+        0.002904854692364148,
+        0.002642120794875382,
+        0.4376679731242007
+      ],
+      "ground_height": -0.0032926362384625213,
+      "tilt_degrees": 1.7352008342308491,
+      "wheel_contacts": 2
+    },
+    {
+      "time": 0.14,
+      "position": [
+        0.0022821933579766913,
+        0.0032916185843338158,
+        0.4208205688898853
+      ],
+      "ground_height": -0.0034874855753002265,
+      "tilt_degrees": 1.020114072952194,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 0.16,
+      "position": [
+        0.0021046100570025522,
+        0.004467214037339409,
+        0.4069626855730189
+      ],
+      "ground_height": -0.0038401642112017957,
+      "tilt_degrees": 1.1668578890716208,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 0.18,
+      "position": [
+        0.0023794289200426946,
+        0.0057710177451491575,
+        0.39744721639156977
+      ],
+      "ground_height": -0.004231305323544703,
+      "tilt_degrees": 1.4969250219803374,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 0.2,
+      "position": [
+        0.0035520450575296267,
+        0.006936419062691943,
+        0.3913914722767681
+      ],
+      "ground_height": -0.004580925718807621,
+      "tilt_degrees": 1.7018117857553436,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 0.22,
+      "position": [
+        0.005945237362823692,
+        0.008186623571635939,
+        0.3874742707451405
+      ],
+      "ground_height": -0.004955987071490853,
+      "tilt_degrees": 1.8244960811719553,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 0.24,
+      "position": [
+        0.00959283501758394,
+        0.009707020456843922,
+        0.3849410393632564
+      ],
+      "ground_height": -0.0054121061370531725,
+      "tilt_degrees": 1.8609969048303727,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 0.26,
+      "position": [
+        0.01440027177277658,
+        0.011500452891167095,
+        0.3835175124184113
+      ],
+      "ground_height": -0.00595013586735007,
+      "tilt_degrees": 1.849413539555855,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 0.28,
+      "position": [
+        0.020304782639090368,
+        0.01353432743549293,
+        0.3830030429012396
+      ],
+      "ground_height": -0.0065602982306479166,
+      "tilt_degrees": 1.730734378490371,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 0.3,
+      "position": [
+        0.027254163759352502,
+        0.015801640432869506,
+        0.3831464873527078
+      ],
+      "ground_height": -0.007240492129860955,
+      "tilt_degrees": 1.4392103160436442,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 0.32,
+      "position": [
+        0.03511977764103862,
+        0.01831586463497857,
+        0.3837995976815789
+      ],
+      "ground_height": -0.007994759390493655,
+      "tilt_degrees": 1.0356876934191308,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 0.34,
+      "position": [
+        0.043722141021072955,
+        0.021108517517112096,
+        0.38479271986013436
+      ],
+      "ground_height": -0.008832555255133628,
+      "tilt_degrees": 0.5580754146394328,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 0.36,
+      "position": [
+        0.052860252010263044,
+        0.02437014448370653,
+        0.3860220441641822
+      ],
+      "ground_height": -0.009811043345111941,
+      "tilt_degrees": 0.25033713378435274,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 0.38,
+      "position": [
+        0.062260388254269605,
+        0.028278748926654818,
+        0.3874157969920661
+      ],
+      "ground_height": -0.010655749785330928,
+      "tilt_degrees": 0.7285304134014616,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 0.4,
+      "position": [
+        0.07165999322740961,
+        0.0329592381575373,
+        0.3890852347422802
+      ],
+      "ground_height": -0.011591847631507477,
+      "tilt_degrees": 1.3053103349606652,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 0.42,
+      "position": [
+        0.08093214028414089,
+        0.03812753549204996,
+        0.39091213554254295
+      ],
+      "ground_height": -0.01262550709840994,
+      "tilt_degrees": 1.7402481675736015,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 0.44,
+      "position": [
+        0.09011042185458157,
+        0.04363912962092626,
+        0.3927797740674121
+      ],
+      "ground_height": -0.01372782592418531,
+      "tilt_degrees": 1.9937040039511182,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 0.46,
+      "position": [
+        0.09930419416858573,
+        0.049362852910747976,
+        0.3944858615148141
+      ],
+      "ground_height": -0.01487257058214965,
+      "tilt_degrees": 2.0736287543911107,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 0.48,
+      "position": [
+        0.10865646713136161,
+        0.05518515902797687,
+        0.3957535115125615
+      ],
+      "ground_height": -0.016037031805595348,
+      "tilt_degrees": 2.0720243822156825,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 0.5,
+      "position": [
+        0.11824642273264614,
+        0.06110921882407354,
+        0.39637839681199044
+      ],
+      "ground_height": -0.01722184376481465,
+      "tilt_degrees": 2.1405163725048926,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 0.52,
+      "position": [
+        0.12806780583613367,
+        0.06720640334550576,
+        0.3963687881003292
+      ],
+      "ground_height": -0.018748061252714547,
+      "tilt_degrees": 2.32156781965365,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 0.54,
+      "position": [
+        0.138075478256372,
+        0.0734817096919512,
+        0.39593376286829823
+      ],
+      "ground_height": -0.021003889764027478,
+      "tilt_degrees": 2.5466794653569447,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 0.56,
+      "position": [
+        0.14818819969462216,
+        0.07990073118828486,
+        0.3953499624435842
+      ],
+      "ground_height": -0.023071687940231924,
+      "tilt_degrees": 2.706006330571923,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 0.58,
+      "position": [
+        0.1582860571802616,
+        0.0863648385268081,
+        0.39495302290054873
+      ],
+      "ground_height": -0.02484499209329217,
+      "tilt_degrees": 2.7666643278156346,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 0.6,
+      "position": [
+        0.16834661287559016,
+        0.09284131025785526,
+        0.3948989011984043
+      ],
+      "ground_height": -0.02635620260124898,
+      "tilt_degrees": 2.7541480932674522,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 0.62,
+      "position": [
+        0.17847001974971755,
+        0.09927345464623952,
+        0.3950488668799279
+      ],
+      "ground_height": -0.027258886730591306,
+      "tilt_degrees": 2.7239416715996416,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 0.64,
+      "position": [
+        0.18876988503817693,
+        0.10561742308609937,
+        0.39534820899671697
+      ],
+      "ground_height": -0.02721854551648835,
+      "tilt_degrees": 2.693129645567342,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 0.66,
+      "position": [
+        0.1992047612431608,
+        0.11193228471642697,
+        0.39600205168855845
+      ],
+      "ground_height": -0.026905354204191614,
+      "tilt_degrees": 2.626376606592971,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 0.68,
+      "position": [
+        0.20951536686945513,
+        0.11836989574754332,
+        0.39703774424383464
+      ],
+      "ground_height": -0.02634313384912139,
+      "tilt_degrees": 2.572580490778678,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 0.7000000000000001,
+      "position": [
+        0.21952386185723768,
+        0.12489919510581399,
+        0.3985259492994814
+      ],
+      "ground_height": -0.025546509771224184,
+      "tilt_degrees": 2.546401872296737,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 0.72,
+      "position": [
+        0.2292527934753503,
+        0.13147186330524063,
+        0.4003455875592351
+      ],
+      "ground_height": -0.02494495300392423,
+      "tilt_degrees": 2.5716095274843336,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 0.74,
+      "position": [
+        0.23882071695073387,
+        0.13798100437714492,
+        0.4024862445589435
+      ],
+      "ground_height": -0.02464118642553448,
+      "tilt_degrees": 2.5878229442537184,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 0.76,
+      "position": [
+        0.24821659343513114,
+        0.1444751900455269,
+        0.404685554412169
+      ],
+      "ground_height": -0.02409570486128218,
+      "tilt_degrees": 2.5459960457849458,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 0.78,
+      "position": [
+        0.25735259533150695,
+        0.1509411017603082,
+        0.40679624298946554
+      ],
+      "ground_height": -0.02332147606459059,
+      "tilt_degrees": 2.520827978255999,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 0.8,
+      "position": [
+        0.26624184611337925,
+        0.157254406309821,
+        0.4086880829341402
+      ],
+      "ground_height": -0.02233953747698396,
+      "tilt_degrees": 2.5513062983910713,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 0.8200000000000001,
+      "position": [
+        0.27497652164957304,
+        0.16334996290929846,
+        0.41018876522453107
+      ],
+      "ground_height": -0.021166804496806274,
+      "tilt_degrees": 2.6204351925062,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 0.84,
+      "position": [
+        0.2836695411867975,
+        0.1692759634546569,
+        0.41112544046826066
+      ],
+      "ground_height": -0.020473154113365147,
+      "tilt_degrees": 2.660260213540265,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 0.86,
+      "position": [
+        0.29240509622593924,
+        0.17520365590180234,
+        0.41136267988367
+      ],
+      "ground_height": -0.019992910698864302,
+      "tilt_degrees": 2.641083539652628,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 0.88,
+      "position": [
+        0.30117829345431707,
+        0.18125142156886068,
+        0.41104688968902797
+      ],
+      "ground_height": -0.019672696903327427,
+      "tilt_degrees": 2.606358273178472,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 0.9,
+      "position": [
+        0.3099744899033382,
+        0.18750327223071095,
+        0.410342100285615
+      ],
+      "ground_height": -0.019125408863216613,
+      "tilt_degrees": 2.5911446217222296,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 0.92,
+      "position": [
+        0.3187960857417164,
+        0.1939997553405175,
+        0.40915437099928276
+      ],
+      "ground_height": -0.01833577017207009,
+      "tilt_degrees": 2.626930827403246,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 0.9400000000000001,
+      "position": [
+        0.32767349691102515,
+        0.2006773628996279,
+        0.4075535240557492
+      ],
+      "ground_height": -0.017302210719725562,
+      "tilt_degrees": 2.7372035078901913,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 0.96,
+      "position": [
+        0.3366477883010478,
+        0.20748707833230443,
+        0.40546116175683156
+      ],
+      "ground_height": -0.016343318558533278,
+      "tilt_degrees": 2.874180319332826,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 0.98,
+      "position": [
+        0.34570705051078665,
+        0.21453167926297612,
+        0.402814860988521
+      ],
+      "ground_height": -0.015613295981173038,
+      "tilt_degrees": 3.0122738035750958,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 1.0,
+      "position": [
+        0.354756230643647,
+        0.22201676843762913,
+        0.40014998643237637
+      ],
+      "ground_height": -0.015120783703370451,
+      "tilt_degrees": 3.0072270353288384,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 1.02,
+      "position": [
+        0.36370654876676234,
+        0.22997638238296592,
+        0.3975807283736346
+      ],
+      "ground_height": -0.015,
+      "tilt_degrees": 2.945521165226057,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 1.04,
+      "position": [
+        0.3725159302698396,
+        0.2385754760322692,
+        0.3951926792803005
+      ],
+      "ground_height": -0.014999999999999998,
+      "tilt_degrees": 2.900341662278879,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 1.06,
+      "position": [
+        0.38111212272238654,
+        0.24782620352401466,
+        0.393128552975018
+      ],
+      "ground_height": -0.014667820842211254,
+      "tilt_degrees": 2.9937095829621128,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 1.08,
+      "position": [
+        0.3894433458249417,
+        0.25759931204430514,
+        0.3912786365777529
+      ],
+      "ground_height": -0.014497351692528004,
+      "tilt_degrees": 3.2428357348145425,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 1.1,
+      "position": [
+        0.3974919823291905,
+        0.2676944881419121,
+        0.3894589724259635
+      ],
+      "ground_height": -0.014671369112764374,
+      "tilt_degrees": 3.5824724429761985,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 1.12,
+      "position": [
+        0.40533031860040414,
+        0.2778792390182222,
+        0.3879377258849241
+      ],
+      "ground_height": -0.015174656473498766,
+      "tilt_degrees": 3.831479236629263,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 1.1400000000000001,
+      "position": [
+        0.41302936408782387,
+        0.2878294121631786,
+        0.38687340549997135
+      ],
+      "ground_height": -0.015975788772372514,
+      "tilt_degrees": 3.9540372714437595,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 1.16,
+      "position": [
+        0.42060698784914824,
+        0.2974144786489048,
+        0.3863700997224741
+      ],
+      "ground_height": -0.0170445137107712,
+      "tilt_degrees": 3.9216137761768475,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 1.18,
+      "position": [
+        0.42806564129241875,
+        0.30665124097794444,
+        0.3863854969282621
+      ],
+      "ground_height": -0.018277625524439733,
+      "tilt_degrees": 3.7475391025016265,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 1.2,
+      "position": [
+        0.4353636522894407,
+        0.3156607464408025,
+        0.38675057479305813
+      ],
+      "ground_height": -0.019259652197141142,
+      "tilt_degrees": 3.4839501241622557,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 1.22,
+      "position": [
+        0.4424635978743114,
+        0.32459395992880813,
+        0.38727438595311636
+      ],
+      "ground_height": -0.0199735778339291,
+      "tilt_degrees": 3.1917808131820085,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 1.24,
+      "position": [
+        0.4493663540515166,
+        0.33354662016906694,
+        0.38793437948700715
+      ],
+      "ground_height": -0.019999999999999997,
+      "tilt_degrees": 2.912979505740734,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 1.26,
+      "position": [
+        0.45611570686832137,
+        0.3425729240180963,
+        0.3887755220243432
+      ],
+      "ground_height": -0.020000000000000004,
+      "tilt_degrees": 2.6744056880915834,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 1.28,
+      "position": [
+        0.46278411085144044,
+        0.3517276194660485,
+        0.38981001462717263
+      ],
+      "ground_height": -0.02,
+      "tilt_degrees": 2.501401413875322,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 1.3,
+      "position": [
+        0.46939288145859465,
+        0.3610536624889253,
+        0.39104726120454397
+      ],
+      "ground_height": -0.02,
+      "tilt_degrees": 2.379123612506604,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 1.32,
+      "position": [
+        0.4759249957557395,
+        0.3705349169866344,
+        0.39249866911851045
+      ],
+      "ground_height": -0.020008260365672777,
+      "tilt_degrees": 2.3035283388191217,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 1.34,
+      "position": [
+        0.4823845212647835,
+        0.3801408970065392,
+        0.3942174232039539
+      ],
+      "ground_height": -0.02,
+      "tilt_degrees": 2.2694152171089015,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 1.36,
+      "position": [
+        0.4887935851273802,
+        0.38980056470070645,
+        0.39613223428914024
+      ],
+      "ground_height": -0.02,
+      "tilt_degrees": 2.2722446246320924,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 1.3800000000000001,
+      "position": [
+        0.4952611240694808,
+        0.3994439345809158,
+        0.39808926815236767
+      ],
+      "ground_height": -0.02,
+      "tilt_degrees": 2.2185220531424115,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 1.4000000000000001,
+      "position": [
+        0.5017844792879027,
+        0.40907990059088567,
+        0.40021429105925266
+      ],
+      "ground_height": -0.02,
+      "tilt_degrees": 1.9085145115904014,
+      "wheel_contacts": 2
+    },
+    {
+      "time": 1.42,
+      "position": [
+        0.5081449498546319,
+        0.4187392598563136,
+        0.4025127376289909
+      ],
+      "ground_height": -0.020000000000000004,
+      "tilt_degrees": 1.4660782842020441,
+      "wheel_contacts": 2
+    },
+    {
+      "time": 1.44,
+      "position": [
+        0.5143417053413532,
+        0.42836161009301293,
+        0.40476444453697447
+      ],
+      "ground_height": -0.02,
+      "tilt_degrees": 0.9602712795905632,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 1.46,
+      "position": [
+        0.5204057949606438,
+        0.43801573295133334,
+        0.40668634238655876
+      ],
+      "ground_height": -0.019999999999999997,
+      "tilt_degrees": 0.7345623141571979,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 1.48,
+      "position": [
+        0.5264313320619318,
+        0.44760425887667965,
+        0.40863862479488805
+      ],
+      "ground_height": -0.01979215839287406,
+      "tilt_degrees": 0.6949565110794368,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 1.5,
+      "position": [
+        0.5324355830160735,
+        0.45712309393982753,
+        0.41036331022011124
+      ],
+      "ground_height": -0.018778733834947242,
+      "tilt_degrees": 0.9389541109224214,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 1.52,
+      "position": [
+        0.5383819618586979,
+        0.4665565676820908,
+        0.41146952386958935
+      ],
+      "ground_height": -0.017549587006729997,
+      "tilt_degrees": 1.242541155263866,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 1.54,
+      "position": [
+        0.5443897645450309,
+        0.4757348924910247,
+        0.4123800195735244
+      ],
+      "ground_height": -0.016077056626625168,
+      "tilt_degrees": 1.2460219453071648,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 1.56,
+      "position": [
+        0.5504265036094267,
+        0.4848036746522532,
+        0.4132007536690679
+      ],
+      "ground_height": -0.014432878150751659,
+      "tilt_degrees": 1.1026333871922878,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 1.58,
+      "position": [
+        0.5564725163422756,
+        0.4939902666602732,
+        0.41389656250258544
+      ],
+      "ground_height": -0.01300181302113677,
+      "tilt_degrees": 0.9726134014498043,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 1.6,
+      "position": [
+        0.562485894034197,
+        0.5034274024310489,
+        0.41450837313682964
+      ],
+      "ground_height": -0.01179133414045121,
+      "tilt_degrees": 0.9199559369531017,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 1.62,
+      "position": [
+        0.568404743855781,
+        0.5131192049769853,
+        0.4151200660645826
+      ],
+      "ground_height": -0.010816239387169368,
+      "tilt_degrees": 0.9617600043006591,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 1.6400000000000001,
+      "position": [
+        0.5742240278251222,
+        0.5230033200813498,
+        0.4157177214910374
+      ],
+      "ground_height": -0.010080695953605784,
+      "tilt_degrees": 1.0405801159975319,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 1.6600000000000001,
+      "position": [
+        0.5800386325334183,
+        0.5330511569345502,
+        0.4160550991489371
+      ],
+      "ground_height": -0.00907340713584055,
+      "tilt_degrees": 1.0965147095948977,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 1.68,
+      "position": [
+        0.5859298202148568,
+        0.5432441727981583,
+        0.41601518629173906
+      ],
+      "ground_height": -0.008212847014333986,
+      "tilt_degrees": 1.0770592008870905,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 1.7,
+      "position": [
+        0.5919741004328823,
+        0.553595467218187,
+        0.4154657068944424
+      ],
+      "ground_height": -0.007575944578396991,
+      "tilt_degrees": 0.9671427297224325,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 1.72,
+      "position": [
+        0.5982242993369985,
+        0.5640821135974337,
+        0.41422848995079303
+      ],
+      "ground_height": -0.00717044954241903,
+      "tilt_degrees": 0.8418018890252095,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 1.74,
+      "position": [
+        0.6046165927785202,
+        0.5747230084960473,
+        0.4122987102612134
+      ],
+      "ground_height": -0.007021933632996597,
+      "tilt_degrees": 0.7990919687045598,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 1.76,
+      "position": [
+        0.61090495078957,
+        0.5856185952513856,
+        0.40992767038181155
+      ],
+      "ground_height": -0.006409504921043024,
+      "tilt_degrees": 0.7957677564524965,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 1.78,
+      "position": [
+        0.6169364852272746,
+        0.5967397345378733,
+        0.4075091138534107
+      ],
+      "ground_height": -0.005806351477272571,
+      "tilt_degrees": 0.8746184817280905,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 1.8,
+      "position": [
+        0.6226051458899875,
+        0.6080274228213438,
+        0.40503193064004905
+      ],
+      "ground_height": -0.005239485411001254,
+      "tilt_degrees": 1.125696420472909,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 1.82,
+      "position": [
+        0.6278367948017596,
+        0.6194530800296455,
+        0.4027264195709825
+      ],
+      "ground_height": -0.004968529052524644,
+      "tilt_degrees": 1.413901034971716,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 1.84,
+      "position": [
+        0.6328041019112828,
+        0.6308409229526585,
+        0.40088123837583
+      ],
+      "ground_height": -0.005492925979308824,
+      "tilt_degrees": 1.7161222539733005,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 1.86,
+      "position": [
+        0.6376330491781314,
+        0.642150296602361,
+        0.39975408700023685
+      ],
+      "ground_height": -0.00628170857944178,
+      "tilt_degrees": 1.9005682348160058,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 1.8800000000000001,
+      "position": [
+        0.6424439256430884,
+        0.6532489788987578,
+        0.3990676733733801
+      ],
+      "ground_height": -0.006839351715069542,
+      "tilt_degrees": 2.005986384915514,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 1.9000000000000001,
+      "position": [
+        0.647209039513024,
+        0.664256640749534,
+        0.39834627810587775
+      ],
+      "ground_height": -0.007181959503843427,
+      "tilt_degrees": 2.1040909175253932,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 1.92,
+      "position": [
+        0.6518624034928785,
+        0.6753836834615375,
+        0.39735497986635876
+      ],
+      "ground_height": -0.0073343729706269005,
+      "tilt_degrees": 2.2416895254891718,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 1.94,
+      "position": [
+        0.6563498290727117,
+        0.6867433271876062,
+        0.39617540556984115
+      ],
+      "ground_height": -0.007601319692881572,
+      "tilt_degrees": 2.3977779872121,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 1.96,
+      "position": [
+        0.6606480873167727,
+        0.6983381662340206,
+        0.39504426092952905
+      ],
+      "ground_height": -0.00809911324377019,
+      "tilt_degrees": 2.55687371972401,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 1.98,
+      "position": [
+        0.6647520032854777,
+        0.7101682571676857,
+        0.3940839055661328
+      ],
+      "ground_height": -0.008820817020400988,
+      "tilt_degrees": 2.6609951589594076,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 2.0,
+      "position": [
+        0.6687195939823942,
+        0.72223818186064,
+        0.3932625070416678
+      ],
+      "ground_height": -0.009758508864587945,
+      "tilt_degrees": 2.686327483093343,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 2.02,
+      "position": [
+        0.6726365745942291,
+        0.7345239394115631,
+        0.3925535440006785
+      ],
+      "ground_height": -0.009092624299580323,
+      "tilt_degrees": 2.7034385687513223,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 2.04,
+      "position": [
+        0.6765695470419412,
+        0.7469479486504597,
+        0.3920341673363953
+      ],
+      "ground_height": -0.0078052051349540375,
+      "tilt_degrees": 2.7548234974337333,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 2.06,
+      "position": [
+        0.6804930088602121,
+        0.7594646394043721,
+        0.391882265864074
+      ],
+      "ground_height": -0.006553536059562787,
+      "tilt_degrees": 2.820051030716118,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 2.08,
+      "position": [
+        0.6843634994618901,
+        0.7720344073904434,
+        0.3921358435857834
+      ],
+      "ground_height": -0.005296559260955647,
+      "tilt_degrees": 2.8650216434894706,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 2.1,
+      "position": [
+        0.6881626179817791,
+        0.7845801147369987,
+        0.3927491119388971
+      ],
+      "ground_height": -0.004747801218990536,
+      "tilt_degrees": 2.8419001814953346,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 2.12,
+      "position": [
+        0.691724127731756,
+        0.7969763673892841,
+        0.3938095742491129
+      ],
+      "ground_height": -0.0042649288494032355,
+      "tilt_degrees": 2.7199178146513288,
+      "wheel_contacts": 2
+    },
+    {
+      "time": 2.14,
+      "position": [
+        0.6949569057822919,
+        0.8091014367545412,
+        0.3954773618378808
+      ],
+      "ground_height": -0.0036388816792976616,
+      "tilt_degrees": 2.5380558055577684,
+      "wheel_contacts": 2
+    },
+    {
+      "time": 2.16,
+      "position": [
+        0.6979897010685971,
+        0.8209449426291424,
+        0.3975951794533385
+      ],
+      "ground_height": -0.00288747900668433,
+      "tilt_degrees": 2.315964147860936,
+      "wheel_contacts": 2
+    },
+    {
+      "time": 2.18,
+      "position": [
+        0.7009273290845117,
+        0.8326109440349865,
+        0.3998002947970147
+      ],
+      "ground_height": -0.0020408355893279744,
+      "tilt_degrees": 2.0286796793545783,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 2.2,
+      "position": [
+        0.7037745043904654,
+        0.844202570730465,
+        0.40197937005288326
+      ],
+      "ground_height": -0.0013073813994909547,
+      "tilt_degrees": 1.616736735289693,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 2.22,
+      "position": [
+        0.7064797310347586,
+        0.8557589702814912,
+        0.4043395460957734
+      ],
+      "ground_height": -0.0007126980911099834,
+      "tilt_degrees": 1.0565728301271973,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 2.24,
+      "position": [
+        0.7089143344822908,
+        0.8672543525272577,
+        0.4063988432644528
+      ],
+      "ground_height": -0.000249187788929257,
+      "tilt_degrees": 1.1134641888968364,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 2.2600000000000002,
+      "position": [
+        0.7113360796582648,
+        0.878424951639309,
+        0.40840989439054604
+      ],
+      "ground_height": 0.0002488986311832661,
+      "tilt_degrees": 1.3110638114454751,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 2.2800000000000002,
+      "position": [
+        0.7137659470441332,
+        0.8892853856852233,
+        0.41051148860882275
+      ],
+      "ground_height": 0.0011075730099567875,
+      "tilt_degrees": 1.1188770794772207,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 2.3000000000000003,
+      "position": [
+        0.7161352982744928,
+        0.9000619574763907,
+        0.41257948197631406
+      ],
+      "ground_height": 0.0020618621922679457,
+      "tilt_degrees": 0.7612031565706632,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 2.32,
+      "position": [
+        0.718383994511995,
+        0.9109154024193035,
+        0.4145007329982428
+      ],
+      "ground_height": 0.003116307242910277,
+      "tilt_degrees": 0.40748530485913875,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 2.34,
+      "position": [
+        0.7204670572087504,
+        0.9218697107821476,
+        0.4162271916097049
+      ],
+      "ground_height": 0.004262055642978961,
+      "tilt_degrees": 0.18242670317608567,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 2.36,
+      "position": [
+        0.7223951567738205,
+        0.9328952765404319,
+        0.41771891776058184
+      ],
+      "ground_height": 0.003201592284526021,
+      "tilt_degrees": 0.24334770216847873,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 2.38,
+      "position": [
+        0.7242142284027995,
+        0.9440025106980128,
+        0.41903380594272627
+      ],
+      "ground_height": 0.001150783967041324,
+      "tilt_degrees": 0.44637332692309445,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 2.4,
+      "position": [
+        0.7259771585414446,
+        0.9551910393228651,
+        0.4201517324332398
+      ],
+      "ground_height": -0.00111563384506428,
+      "tilt_degrees": 0.6877819747385299,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 2.42,
+      "position": [
+        0.7276546120982531,
+        0.9664635873975503,
+        0.4209698758877919
+      ],
+      "ground_height": -0.0033833609361905497,
+      "tilt_degrees": 0.9025287739866581,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 2.44,
+      "position": [
+        0.7291343310012789,
+        0.9778308866525035,
+        0.4213227948143696
+      ],
+      "ground_height": -0.005283088665250375,
+      "tilt_degrees": 1.0320980170448508,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 2.46,
+      "position": [
+        0.7302222156056616,
+        0.9893314236486841,
+        0.42135898211282335
+      ],
+      "ground_height": -0.0064331423648684456,
+      "tilt_degrees": 1.0234239476172284,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 2.48,
+      "position": [
+        0.7308058095015997,
+        1.0009402700451575,
+        0.42114430070561837
+      ],
+      "ground_height": -0.007594027004515738,
+      "tilt_degrees": 1.007871204167569,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 2.5,
+      "position": [
+        0.7308139855454467,
+        1.0125973447106134,
+        0.42068620683131247
+      ],
+      "ground_height": -0.008759734471061337,
+      "tilt_degrees": 1.1839125173922513,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 2.52,
+      "position": [
+        0.7302700955620373,
+        1.0242157893808894,
+        0.4198857077985331
+      ],
+      "ground_height": -0.009921578938088942,
+      "tilt_degrees": 1.6114508399840397,
+      "wheel_contacts": 2
+    },
+    {
+      "time": 2.54,
+      "position": [
+        0.7292577891850464,
+        1.0357529413807167,
+        0.41847921789533143
+      ],
+      "ground_height": -0.01107529413807164,
+      "tilt_degrees": 2.130405055303706,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 2.56,
+      "position": [
+        0.7278948748718633,
+        1.0471671486146485,
+        0.4167174233704234
+      ],
+      "ground_height": -0.012216714861464837,
+      "tilt_degrees": 2.583820621448823,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 2.58,
+      "position": [
+        0.7265533766489223,
+        1.0583794410703655,
+        0.41517029167804154
+      ],
+      "ground_height": -0.013337944107036535,
+      "tilt_degrees": 2.8103189904254675,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 2.6,
+      "position": [
+        0.7254149629570391,
+        1.0694645361832502,
+        0.4140013974172069
+      ],
+      "ground_height": -0.014446453618324995,
+      "tilt_degrees": 2.7930522961519504,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 2.62,
+      "position": [
+        0.7243481516880078,
+        1.080488750326973,
+        0.41310255300891235
+      ],
+      "ground_height": -0.015541719367426089,
+      "tilt_degrees": 2.6604502140478505,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 2.64,
+      "position": [
+        0.7231814056995857,
+        1.091483737759207,
+        0.4122774565431539
+      ],
+      "ground_height": -0.016588419312843883,
+      "tilt_degrees": 2.495732941618485,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 2.66,
+      "position": [
+        0.7218554904914437,
+        1.102498562372492,
+        0.4113720292729455
+      ],
+      "ground_height": -0.01757691725554529,
+      "tilt_degrees": 2.3220240045525196,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 2.68,
+      "position": [
+        0.7203610197902913,
+        1.1135773670783395,
+        0.4104438822667629
+      ],
+      "ground_height": -0.018499817422995758,
+      "tilt_degrees": 2.15843693331637,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 2.7,
+      "position": [
+        0.7187025523461121,
+        1.1247238674347055,
+        0.4095567900436129
+      ],
+      "ground_height": -0.019346119838832714,
+      "tilt_degrees": 2.0282056580562773,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 2.72,
+      "position": [
+        0.7169243715331267,
+        1.136008926584823,
+        0.40869673699699827
+      ],
+      "ground_height": -0.017168459838184304,
+      "tilt_degrees": 1.9698228915553246,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 2.74,
+      "position": [
+        0.7150814398098111,
+        1.1474903992524719,
+        0.40785935567189874
+      ],
+      "ground_height": -0.01495620888786084,
+      "tilt_degrees": 1.9870456147476745,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 2.7600000000000002,
+      "position": [
+        0.7131582178215445,
+        1.1591994438788082,
+        0.40707850772956045
+      ],
+      "ground_height": -0.012785897736467211,
+      "tilt_degrees": 2.071137577998744,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 2.7800000000000002,
+      "position": [
+        0.7111361652218966,
+        1.1711041498138337,
+        0.4064223694686251
+      ],
+      "ground_height": -0.010671147190630777,
+      "tilt_degrees": 2.1840940950358254,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 2.8000000000000003,
+      "position": [
+        0.7090692164534196,
+        1.1831365287408642,
+        0.40585096261551545
+      ],
+      "ground_height": -0.008372694251827115,
+      "tilt_degrees": 2.260230409165824,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 2.82,
+      "position": [
+        0.7071057098935566,
+        1.1952444005121314,
+        0.40538718545546737
+      ],
+      "ground_height": -0.005951119897573705,
+      "tilt_degrees": 2.250514397303285,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 2.84,
+      "position": [
+        0.7054142066764327,
+        1.2073821718407465,
+        0.4052388227940133
+      ],
+      "ground_height": -0.0035235656318506874,
+      "tilt_degrees": 2.0443102732800122,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 2.86,
+      "position": [
+        0.7038719974529681,
+        1.2194528272153833,
+        0.40557970761583023
+      ],
+      "ground_height": -0.001109434556923361,
+      "tilt_degrees": 1.6737427535013802,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 2.88,
+      "position": [
+        0.7023384194777448,
+        1.2313373786470996,
+        0.406202960733257
+      ],
+      "ground_height": 0.0012674757294199425,
+      "tilt_degrees": 1.3154884536235294,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 2.9,
+      "position": [
+        0.7008771272448001,
+        1.2430029064797128,
+        0.40715524298886596
+      ],
+      "ground_height": 0.0036005812959425043,
+      "tilt_degrees": 0.9778936712523681,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 2.92,
+      "position": [
+        0.6995264737027672,
+        1.2544087264435164,
+        0.4084183862901291
+      ],
+      "ground_height": 0.005881745288703257,
+      "tilt_degrees": 0.7655441979500052,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 2.94,
+      "position": [
+        0.6981577276161764,
+        1.2655318964199196,
+        0.4095608175004324
+      ],
+      "ground_height": 0.008106379283983927,
+      "tilt_degrees": 1.0496866682454586,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 2.96,
+      "position": [
+        0.6969948114844797,
+        1.2764211883200958,
+        0.4106161852684916
+      ],
+      "ground_height": 0.010284237664019143,
+      "tilt_degrees": 1.3725310279959761,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 2.98,
+      "position": [
+        0.6961002926309843,
+        1.287108773634187,
+        0.4114302303135959
+      ],
+      "ground_height": 0.012421754726837406,
+      "tilt_degrees": 1.5839657559086109,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 3.0,
+      "position": [
+        0.6954203299851677,
+        1.2976058777614652,
+        0.412193843050998
+      ],
+      "ground_height": 0.014521175552293073,
+      "tilt_degrees": 1.5900085666112918,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 3.02,
+      "position": [
+        0.6947323529899221,
+        1.3080100299859747,
+        0.41299092792895065
+      ],
+      "ground_height": 0.01660200599719488,
+      "tilt_degrees": 1.4892126287082066,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 3.04,
+      "position": [
+        0.693814965812877,
+        1.318435008089068,
+        0.41383733979694426
+      ],
+      "ground_height": 0.01868700161781362,
+      "tilt_degrees": 1.3488953862770794,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 3.06,
+      "position": [
+        0.6925185164548474,
+        1.3289158270494934,
+        0.4147219395488755
+      ],
+      "ground_height": 0.01974561625625241,
+      "tilt_degrees": 1.2012424575175686,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 3.08,
+      "position": [
+        0.6908021998112179,
+        1.3394407036822198,
+        0.41565426543334827
+      ],
+      "ground_height": 0.019012319401780043,
+      "tilt_degrees": 1.046296968285234,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 3.1,
+      "position": [
+        0.6886826141293587,
+        1.3499932657608826,
+        0.4166771307483017
+      ],
+      "ground_height": 0.018184619846389107,
+      "tilt_degrees": 0.8702796119640449,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 3.12,
+      "position": [
+        0.6861917895747849,
+        1.360582534775528,
+        0.41779665425857543
+      ],
+      "ground_height": 0.01723821100593758,
+      "tilt_degrees": 0.6640621986482648,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 3.14,
+      "position": [
+        0.6833656652233253,
+        1.3712790834692155,
+        0.41885872916791506
+      ],
+      "ground_height": 0.016146402291369988,
+      "tilt_degrees": 0.4889671973579598,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 3.16,
+      "position": [
+        0.6802530701818578,
+        1.3821615005864176,
+        0.4196702283001227
+      ],
+      "ground_height": 0.014809156959544012,
+      "tilt_degrees": 0.43254080098761805,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 3.18,
+      "position": [
+        0.676763014632548,
+        1.3932072886243179,
+        0.42022385765099046
+      ],
+      "ground_height": 0.013355572600823037,
+      "tilt_degrees": 0.567537614110912,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 3.2,
+      "position": [
+        0.67292228853259,
+        1.4043020878922055,
+        0.4205672025435276
+      ],
+      "ground_height": 0.011983782632103864,
+      "tilt_degrees": 0.8243615824313847,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 3.22,
+      "position": [
+        0.6686362296620203,
+        1.4152917503662528,
+        0.42075379248629463
+      ],
+      "ground_height": 0.010847262821268825,
+      "tilt_degrees": 1.1497747576215118,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 3.24,
+      "position": [
+        0.6639009389878056,
+        1.4260113869913578,
+        0.4208868426339208
+      ],
+      "ground_height": 0.009977549108151969,
+      "tilt_degrees": 1.4719898182104931,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 3.2600000000000002,
+      "position": [
+        0.6588369602548533,
+        1.4363487536228403,
+        0.42108667289359264
+      ],
+      "ground_height": 0.009633139288272302,
+      "tilt_degrees": 1.7426050528463877,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 3.2800000000000002,
+      "position": [
+        0.6536299596712886,
+        1.4463303185512015,
+        0.42130049448263707
+      ],
+      "ground_height": 0.009088340464673116,
+      "tilt_degrees": 1.9526612492765631,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 3.3000000000000003,
+      "position": [
+        0.6484172523581061,
+        1.4560884844483248,
+        0.42149029247261094
+      ],
+      "ground_height": 0.008347165326682466,
+      "tilt_degrees": 2.1362902236191523,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 3.3200000000000003,
+      "position": [
+        0.6433825062676667,
+        1.4658692592103015,
+        0.4213735408379323
+      ],
+      "ground_height": 0.0074156329061463785,
+      "tilt_degrees": 2.3303529620429697,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 3.34,
+      "position": [
+        0.6385070936855463,
+        1.4758842174462767,
+        0.4205790044085469
+      ],
+      "ground_height": 0.006262287623926923,
+      "tilt_degrees": 2.5907213461566614,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 3.36,
+      "position": [
+        0.6336707541887965,
+        1.4861364432106299,
+        0.41916149557243243
+      ],
+      "ground_height": 0.004753431097816617,
+      "tilt_degrees": 2.9109720476126486,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 3.38,
+      "position": [
+        0.6287466809380347,
+        1.4965735189286156,
+        0.4173321987420612
+      ],
+      "ground_height": 0.0032173162009419085,
+      "tilt_degrees": 3.2466146249684344,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 3.4,
+      "position": [
+        0.6237245064807619,
+        1.5071552012796583,
+        0.4153550330041202
+      ],
+      "ground_height": 0.0016569305201103648,
+      "tilt_degrees": 3.567619942811003,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 3.42,
+      "position": [
+        0.6186257438628823,
+        1.5177981662418996,
+        0.41356584600494956
+      ],
+      "ground_height": 8.27577620982823e-05,
+      "tilt_degrees": 3.880462899349706,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 3.44,
+      "position": [
+        0.6134602064796356,
+        1.5284597206446318,
+        0.4120738358636072
+      ],
+      "ground_height": -0.0011539793520364584,
+      "tilt_degrees": 4.191092522863142,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 3.46,
+      "position": [
+        0.6081568184855467,
+        1.5391467366257319,
+        0.4108614722404958
+      ],
+      "ground_height": -0.0016843181514452966,
+      "tilt_degrees": 4.452777945570921,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 3.48,
+      "position": [
+        0.6026286197113478,
+        1.5498455571197278,
+        0.40994011873501784
+      ],
+      "ground_height": -0.0022371380288652176,
+      "tilt_degrees": 4.651957860131374,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 3.5,
+      "position": [
+        0.5969165923527378,
+        1.5605683852135555,
+        0.40923256776455935
+      ],
+      "ground_height": -0.002808340764726225,
+      "tilt_degrees": 4.837729847398075,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 3.52,
+      "position": [
+        0.5911400369499733,
+        1.5714223600744908,
+        0.40875015064013015
+      ],
+      "ground_height": -0.003385996305002692,
+      "tilt_degrees": 4.979615444646111,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 3.54,
+      "position": [
+        0.5853070970007007,
+        1.582444011536798,
+        0.4085364074533475
+      ],
+      "ground_height": -0.0039692902999298955,
+      "tilt_degrees": 4.935840353453965,
+      "wheel_contacts": 2
+    },
+    {
+      "time": 3.56,
+      "position": [
+        0.57942863009198,
+        1.5935531669206533,
+        0.40863877975217927
+      ],
+      "ground_height": -0.004557136990801993,
+      "tilt_degrees": 4.71062227218356,
+      "wheel_contacts": 2
+    },
+    {
+      "time": 3.58,
+      "position": [
+        0.5736451911798058,
+        1.604786926851175,
+        0.40899531128815386
+      ],
+      "ground_height": -0.005054769699570525,
+      "tilt_degrees": 4.279055780511153,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 3.6,
+      "position": [
+        0.5680046523141046,
+        1.6161779171180901,
+        0.4097702935905069
+      ],
+      "ground_height": -0.005123427074145502,
+      "tilt_degrees": 3.7819033675024825,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 3.62,
+      "position": [
+        0.5623541967106924,
+        1.6276497713364204,
+        0.4109760432147356
+      ],
+      "ground_height": -0.004735022866357923,
+      "tilt_degrees": 3.4572933098253773,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 3.64,
+      "position": [
+        0.5567295375122823,
+        1.6390917408717869,
+        0.4124033624495883
+      ],
+      "ground_height": -0.003590825912821316,
+      "tilt_degrees": 3.2649000250469324,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 3.66,
+      "position": [
+        0.5513017333813647,
+        1.650339764366655,
+        0.4138005614700998
+      ],
+      "ground_height": -0.002466023563334545,
+      "tilt_degrees": 3.197334598648747,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 3.68,
+      "position": [
+        0.5461927797689353,
+        1.6613553482252499,
+        0.4151000703055272
+      ],
+      "ground_height": -0.0013644651774750117,
+      "tilt_degrees": 3.153234704676595,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 3.7,
+      "position": [
+        0.5412883634672818,
+        1.6720997843890117,
+        0.4163448818038979
+      ],
+      "ground_height": -0.0002900215610988255,
+      "tilt_degrees": 3.0773730481906143,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 3.72,
+      "position": [
+        0.5363734854561257,
+        1.6826093959867323,
+        0.417460355427451
+      ],
+      "ground_height": 0.0005878488895032168,
+      "tilt_degrees": 2.946954357841151,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 3.74,
+      "position": [
+        0.5312641718436282,
+        1.6929346345563008,
+        0.41832910858532407
+      ],
+      "ground_height": 0.0015687721900033685,
+      "tilt_degrees": 2.76309752347403,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 3.7600000000000002,
+      "position": [
+        0.5258701455477992,
+        1.703062755920641,
+        0.4189440766864234
+      ],
+      "ground_height": 0.002757438227817452,
+      "tilt_degrees": 2.5590486483747013,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 3.7800000000000002,
+      "position": [
+        0.520150549240607,
+        1.712937983376245,
+        0.4193702230973372
+      ],
+      "ground_height": 0.0037937983376244945,
+      "tilt_degrees": 2.345384985996399,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 3.8000000000000003,
+      "position": [
+        0.514088991382292,
+        1.7225001892846759,
+        0.41969061521733275
+      ],
+      "ground_height": 0.004750018928467626,
+      "tilt_degrees": 2.127985795243876,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 3.8200000000000003,
+      "position": [
+        0.50768718958113,
+        1.731768748049424,
+        0.4199742221039454
+      ],
+      "ground_height": 0.004999999999999999,
+      "tilt_degrees": 1.9343089963939233,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 3.84,
+      "position": [
+        0.500988505890788,
+        1.7408812045198256,
+        0.4200678709302336
+      ],
+      "ground_height": 0.005000000000000001,
+      "tilt_degrees": 1.8226106695722082,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 3.86,
+      "position": [
+        0.493942051712211,
+        1.7499408723214458,
+        0.41994265037165124
+      ],
+      "ground_height": 0.005000000000000001,
+      "tilt_degrees": 1.7760798998459661,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 3.88,
+      "position": [
+        0.4865041372717812,
+        1.7588952040841639,
+        0.419756694939948
+      ],
+      "ground_height": 0.005,
+      "tilt_degrees": 1.7605207841129724,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 3.9,
+      "position": [
+        0.47859352872812183,
+        1.7676256009526832,
+        0.4196792283974211
+      ],
+      "ground_height": 0.005,
+      "tilt_degrees": 1.6717413390861666,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 3.92,
+      "position": [
+        0.47036866094422247,
+        1.7760988266284032,
+        0.41959078821655654
+      ],
+      "ground_height": 0.004426983431581917,
+      "tilt_degrees": 1.6289085911214793,
+      "wheel_contacts": 2
+    },
+    {
+      "time": 3.94,
+      "position": [
+        0.4617852696157398,
+        1.7843066651968567,
+        0.41960765836407976
+      ],
+      "ground_height": 0.002747860441888292,
+      "tilt_degrees": 1.7002113707463617,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 3.96,
+      "position": [
+        0.45299758512347854,
+        1.7923864426319402,
+        0.4199468097504907
+      ],
+      "ground_height": 0.001061114249153903,
+      "tilt_degrees": 1.9286905693740923,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 3.98,
+      "position": [
+        0.4442688831188401,
+        1.8004725105584032,
+        0.4201829941427882
+      ],
+      "ground_height": -0.0006203627439563065,
+      "tilt_degrees": 2.1674806437056673,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 4.0,
+      "position": [
+        0.4355549281361211,
+        1.8086484666029359,
+        0.419799783457683
+      ],
+      "ground_height": -0.0023093538466814325,
+      "tilt_degrees": 2.503991761113749,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 4.0200000000000005,
+      "position": [
+        0.42688300201112034,
+        1.816940728791983,
+        0.418517852031785
+      ],
+      "ground_height": -0.004005772678086217,
+      "tilt_degrees": 2.838278069449556,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 4.04,
+      "position": [
+        0.41813381995411014,
+        1.825232734441424,
+        0.41677056892324704
+      ],
+      "ground_height": -0.005003195993155394,
+      "tilt_degrees": 3.1368816444903684,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 4.0600000000000005,
+      "position": [
+        0.409399436182487,
+        1.8334690497349662,
+        0.41486239236358435
+      ],
+      "ground_height": -0.0052642439017280655,
+      "tilt_degrees": 3.4693108593051782,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 4.08,
+      "position": [
+        0.40078657921507643,
+        1.8417624798124748,
+        0.4129333210644424
+      ],
+      "ground_height": -0.005811753954196472,
+      "tilt_degrees": 3.792972511144886,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 4.1,
+      "position": [
+        0.3923453466912033,
+        1.8501279961892694,
+        0.41110717458516494
+      ],
+      "ground_height": -0.006641092007810684,
+      "tilt_degrees": 3.9919841390726005,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 4.12,
+      "position": [
+        0.38397265962956884,
+        1.858441614758054,
+        0.4095806457663035
+      ],
+      "ground_height": -0.007744041022431022,
+      "tilt_degrees": 4.1142947824117195,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 4.14,
+      "position": [
+        0.3755196904235915,
+        1.86657253295457,
+        0.4083964371498113
+      ],
+      "ground_height": -0.009114043600935068,
+      "tilt_degrees": 4.229670952418531,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 4.16,
+      "position": [
+        0.3668549486928031,
+        1.8744668816282641,
+        0.4075253424503833
+      ],
+      "ground_height": -0.011567013871284625,
+      "tilt_degrees": 4.369390963208422,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 4.18,
+      "position": [
+        0.35798481786165615,
+        1.8820808550647046,
+        0.4069897701797412
+      ],
+      "ground_height": -0.014111121934139277,
+      "tilt_degrees": 4.579683456917173,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 4.2,
+      "position": [
+        0.3489805181715531,
+        1.8894744610409422,
+        0.40664485273321743
+      ],
+      "ground_height": -0.016651342469783545,
+      "tilt_degrees": 4.883917700498545,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 4.22,
+      "position": [
+        0.3398414960998953,
+        1.8968008994229473,
+        0.4061965668939925
+      ],
+      "ground_height": -0.0192117907223156,
+      "tilt_degrees": 5.200019843274688,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 4.24,
+      "position": [
+        0.33056863009816806,
+        1.9041683844827877,
+        0.40574828722193007
+      ],
+      "ground_height": -0.021803112428645056,
+      "tilt_degrees": 5.402228092760591,
+      "wheel_contacts": 2
+    },
+    {
+      "time": 4.26,
+      "position": [
+        0.3211228568439589,
+        1.911637272030378,
+        0.40559712659603264
+      ],
+      "ground_height": -0.023276012887433667,
+      "tilt_degrees": 5.378858749622078,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 4.28,
+      "position": [
+        0.31157199748267583,
+        1.9193490671386373,
+        0.405721231771169
+      ],
+      "ground_height": -0.023092106462131314,
+      "tilt_degrees": 5.10862470290798,
+      "wheel_contacts": 2
+    },
+    {
+      "time": 4.3,
+      "position": [
+        0.3020588935715842,
+        1.9274435795377378,
+        0.40615810589438534
+      ],
+      "ground_height": -0.022461531403384645,
+      "tilt_degrees": 4.512079314511789,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 4.32,
+      "position": [
+        0.2925903091010845,
+        1.9357707796510288,
+        0.4068986488946478
+      ],
+      "ground_height": -0.02068195294500562,
+      "tilt_degrees": 3.9540926520416098,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 4.34,
+      "position": [
+        0.28302411146189016,
+        1.944068181943062,
+        0.40766393985686566
+      ],
+      "ground_height": -0.018895592951882777,
+      "tilt_degrees": 3.84853185130571,
+      "wheel_contacts": 3
+    },
+    {
+      "time": 4.36,
+      "position": [
+        0.27339252479252635,
+        1.9523417302455277,
+        0.4082809076186462
+      ],
+      "ground_height": -0.016944331933952554,
+      "tilt_degrees": 4.0289986713748585,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 4.38,
+      "position": [
+        0.2638266766023427,
+        1.9606544205307277,
+        0.40848136166525273
+      ],
+      "ground_height": -0.014199893267395822,
+      "tilt_degrees": 4.317967483002476,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 4.4,
+      "position": [
+        0.25441512282495915,
+        1.9691034888138244,
+        0.4084063388532994
+      ],
+      "ground_height": -0.01147267568360931,
+      "tilt_degrees": 4.361100021064084,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 4.42,
+      "position": [
+        0.2450314805287005,
+        1.9775352050201473,
+        0.40828089712299204
+      ],
+      "ground_height": -0.008651207783730679,
+      "tilt_degrees": 4.223358120834904,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 4.44,
+      "position": [
+        0.23552083874890584,
+        1.9857611116365965,
+        0.40835541636615197
+      ],
+      "ground_height": -0.005801624745546355,
+      "tilt_degrees": 4.0478233792118195,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 4.46,
+      "position": [
+        0.22575547059833215,
+        1.9936702998152644,
+        0.408649283516199
+      ],
+      "ground_height": -0.0032558544129951154,
+      "tilt_degrees": 3.8459902142349778,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 4.48,
+      "position": [
+        0.21574371088964236,
+        2.0011487249811974,
+        0.40913772252574143
+      ],
+      "ground_height": -0.0010179499963950958,
+      "tilt_degrees": 3.664523702746612,
+      "wheel_contacts": 4
+    },
+    {
+      "time": 4.5,
+      "position": [
+        0.2055310630851609,
+        2.00820293524618,
+        0.4096383174762082
+      ],
+      "ground_height": 0.0009212292041951181,
+      "tilt_degrees": 3.545633205059046,
+      "wheel_contacts": 4
+    }
+  ]
+}

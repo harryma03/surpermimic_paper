@@ -1,0 +1,1 @@
+{"date": "2026-12-10", "task": "Titatit-Velocity-Rough-WM-Warp", "evaluation": "Titatit MuJoCo ONNX sim2sim playback", "source": "用户现场定性观察", "observation_verbatim": "左右和自选都有不对称，跟实机很类似", "checkpoint_attribution": "未指定具体消融组", "quantitative_measurement": null}

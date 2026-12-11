@@ -1,0 +1,2010 @@
+{
+  "task": "Titatit-OfficialPD-Filter-Velocity-Rough-WM-Warp",
+  "seed": 101,
+  "protocol": "matched actions, sampled events, no oracle",
+  "fixed_commands": true,
+  "terrain_curriculum_frozen": true,
+  "simulator_push_enabled": true,
+  "sources": {
+    "logs/iros_exp3/legacy_monolithic/seed_1/last.pt": {
+      "control": {
+        "Eval/failure_rate": 0.0,
+        "Eval/real_objective_norm": 0.12065880883164937,
+        "Eval/vx_mae": 0.5055615650489926,
+        "Eval/vy_mae": 0.23519192589446902,
+        "Eval/wz_mae": 0.40232018241658807
+      },
+      "real_sim_steps": 512,
+      "models": {
+        "logs/iros_exp3/legacy_monolithic/seed_1/last.pt": {
+          "1": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 2.8893256187438965,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 2.8893256187438965,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            }
+          },
+          "8": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 78.58631896972656,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 78.58631896972656,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            }
+          },
+          "16": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 123.36212921142578,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.012231603264808655
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 123.36212921142578,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.012231603264808655
+            }
+          },
+          "32": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 211.89488220214844,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.5311521291732788
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 211.89488220214844,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.5311521291732788
+            }
+          }
+        },
+        "logs/iros_exp3/physical_monolithic/seed_1/last.pt": {
+          "1": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 0.10308698564767838,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 0.10308698564767838,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            }
+          },
+          "8": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 4.471906661987305,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 4.471906661987305,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            }
+          },
+          "16": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 5.322413921356201,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.014825837686657906
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 5.322413921356201,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.014825837686657906
+            }
+          },
+          "32": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 14.553544998168945,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.3171443045139313
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 14.553544998168945,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.3171443045139313
+            }
+          }
+        },
+        "logs/iros_exp3/legacy_factorized/seed_1/last.pt": {
+          "1": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 2.7218570709228516,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 2.7218570709228516,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            }
+          },
+          "8": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 58.96928787231445,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 58.96928787231445,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            }
+          },
+          "16": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 97.78582763671875,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.012231603264808655
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 97.78582763671875,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.012231603264808655
+            }
+          },
+          "32": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 222.85353088378906,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.5311521291732788
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 222.85353088378906,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.5311521291732788
+            }
+          }
+        },
+        "logs/iros_exp3/physical_factorized/seed_1/last.pt": {
+          "1": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 0.09608633816242218,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 0.09608633816242218,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            }
+          },
+          "8": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 2.4672250747680664,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 2.4672250747680664,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            }
+          },
+          "16": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 4.586001873016357,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.02221313863992691
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 4.586001873016357,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.02221313863992691
+            }
+          },
+          "32": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 13.917613983154297,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.3141429126262665
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 13.917613983154297,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.3141429126262665
+            }
+          }
+        }
+      }
+    },
+    "logs/iros_exp3/physical_monolithic/seed_1/last.pt": {
+      "control": {
+        "Eval/failure_rate": 0.0,
+        "Eval/real_objective_norm": 0.17408809153130278,
+        "Eval/vx_mae": 0.4625514429062605,
+        "Eval/vy_mae": 0.22054727678187191,
+        "Eval/wz_mae": 0.2616843534633517
+      },
+      "real_sim_steps": 512,
+      "models": {
+        "logs/iros_exp3/legacy_monolithic/seed_1/last.pt": {
+          "1": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 3.0118296146392822,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 3.0118296146392822,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            }
+          },
+          "8": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 79.24772644042969,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 79.24772644042969,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            }
+          },
+          "16": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 114.10694885253906,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.08030742406845093
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 114.10694885253906,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.08030742406845093
+            }
+          },
+          "32": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 215.79354858398438,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.5713403224945068
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 215.79354858398438,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.5713403224945068
+            }
+          }
+        },
+        "logs/iros_exp3/physical_monolithic/seed_1/last.pt": {
+          "1": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 0.03853622078895569,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 0.03853622078895569,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            }
+          },
+          "8": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 0.7202030420303345,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 0.7202030420303345,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            }
+          },
+          "16": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 2.5120792388916016,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.04160726070404053
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 2.5120792388916016,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.04160726070404053
+            }
+          },
+          "32": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 9.188511848449707,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.2652416527271271
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 9.188511848449707,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.2652416527271271
+            }
+          }
+        },
+        "logs/iros_exp3/legacy_factorized/seed_1/last.pt": {
+          "1": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 2.812523603439331,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 2.812523603439331,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            }
+          },
+          "8": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 53.16719055175781,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 53.16719055175781,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            }
+          },
+          "16": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 94.6093521118164,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.08030742406845093
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 94.6093521118164,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.08030742406845093
+            }
+          },
+          "32": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 210.95330810546875,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.5713403224945068
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 210.95330810546875,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.5713403224945068
+            }
+          }
+        },
+        "logs/iros_exp3/physical_factorized/seed_1/last.pt": {
+          "1": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 0.03736983239650726,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 0.03736983239650726,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            }
+          },
+          "8": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 2.5393145084381104,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 2.5393145084381104,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            }
+          },
+          "16": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 6.944471836090088,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.06449058651924133
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 6.944471836090088,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.06449058651924133
+            }
+          },
+          "32": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 13.34537410736084,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.3544960618019104
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 13.34537410736084,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.3544960618019104
+            }
+          }
+        }
+      }
+    },
+    "logs/iros_exp3/legacy_factorized/seed_1/last.pt": {
+      "control": {
+        "Eval/failure_rate": 0.0,
+        "Eval/real_objective_norm": 0.13885914971979219,
+        "Eval/vx_mae": 0.4857039647176862,
+        "Eval/vy_mae": 0.22810141928493977,
+        "Eval/wz_mae": 0.3486041910946369
+      },
+      "real_sim_steps": 512,
+      "models": {
+        "logs/iros_exp3/legacy_monolithic/seed_1/last.pt": {
+          "1": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 3.164022922515869,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 3.164022922515869,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            }
+          },
+          "8": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 68.38516998291016,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 68.38516998291016,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            }
+          },
+          "16": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 117.26293182373047,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.06299928575754166
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 117.26293182373047,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.06299928575754166
+            }
+          },
+          "32": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 214.6183319091797,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.4687753915786743
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 214.6183319091797,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.4687753915786743
+            }
+          }
+        },
+        "logs/iros_exp3/physical_monolithic/seed_1/last.pt": {
+          "1": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 0.07248500734567642,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 0.07248500734567642,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            }
+          },
+          "8": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 1.8740994930267334,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 1.8740994930267334,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            }
+          },
+          "16": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 5.486361980438232,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.06365997344255447
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 5.486361980438232,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.06365997344255447
+            }
+          },
+          "32": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 20.29205894470215,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.3162931501865387
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 20.29205894470215,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.3162931501865387
+            }
+          }
+        },
+        "logs/iros_exp3/legacy_factorized/seed_1/last.pt": {
+          "1": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 2.9399452209472656,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 2.9399452209472656,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            }
+          },
+          "8": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 58.795745849609375,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 58.795745849609375,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            }
+          },
+          "16": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 109.74195098876953,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.06299928575754166
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 109.74195098876953,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.06299928575754166
+            }
+          },
+          "32": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 251.58901977539062,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.4687753915786743
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 251.58901977539062,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.4687753915786743
+            }
+          }
+        },
+        "logs/iros_exp3/physical_factorized/seed_1/last.pt": {
+          "1": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 0.07322835177183151,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 0.07322835177183151,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            }
+          },
+          "8": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 1.4862101078033447,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 1.4862101078033447,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            }
+          },
+          "16": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 5.19182825088501,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.06630812585353851
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 5.19182825088501,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.06630812585353851
+            }
+          },
+          "32": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 24.68525505065918,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.32111382484436035
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 24.68525505065918,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.32111382484436035
+            }
+          }
+        }
+      }
+    },
+    "logs/iros_exp3/physical_factorized/seed_1/last.pt": {
+      "control": {
+        "Eval/failure_rate": 0.0,
+        "Eval/real_objective_norm": 0.20208671421278268,
+        "Eval/vx_mae": 0.46239380701445043,
+        "Eval/vy_mae": 0.21171163115650415,
+        "Eval/wz_mae": 0.25344621716067195
+      },
+      "real_sim_steps": 512,
+      "models": {
+        "logs/iros_exp3/legacy_monolithic/seed_1/last.pt": {
+          "1": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 3.090543270111084,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 3.090543270111084,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            }
+          },
+          "8": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 70.65714263916016,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 70.65714263916016,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            }
+          },
+          "16": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 111.4610824584961,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.05068539083003998
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 111.4610824584961,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.05068539083003998
+            }
+          },
+          "32": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 210.38668823242188,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.6596684455871582
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 210.38668823242188,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.6596684455871582
+            }
+          }
+        },
+        "logs/iros_exp3/physical_monolithic/seed_1/last.pt": {
+          "1": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 0.042613569647073746,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 0.042613569647073746,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            }
+          },
+          "8": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 2.4369280338287354,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 2.4369280338287354,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            }
+          },
+          "16": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 4.465906620025635,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.06144634261727333
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 4.465906620025635,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.06144634261727333
+            }
+          },
+          "32": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 13.116527557373047,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.41818127036094666
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 13.116527557373047,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.41818127036094666
+            }
+          }
+        },
+        "logs/iros_exp3/legacy_factorized/seed_1/last.pt": {
+          "1": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 2.7789299488067627,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 2.7789299488067627,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            }
+          },
+          "8": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 55.14149475097656,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 55.14149475097656,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            }
+          },
+          "16": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 89.29557037353516,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.05068539083003998
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 89.29557037353516,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.05068539083003998
+            }
+          },
+          "32": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 187.1256103515625,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.6596684455871582
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 187.1256103515625,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.6596684455871582
+            }
+          }
+        },
+        "logs/iros_exp3/physical_factorized/seed_1/last.pt": {
+          "1": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 0.03458424657583237,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 0.03458424657583237,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            }
+          },
+          "8": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 0.8003702163696289,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 0.8003702163696289,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.0
+            }
+          },
+          "16": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 2.0350019931793213,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.05679891258478165
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 2.0350019931793213,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.05679891258478165
+            }
+          },
+          "32": {
+            "no_push_window": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 6.448244094848633,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.24829211831092834
+            },
+            "push_window": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "push_endpoint": {
+              "samples": 0,
+              "state_nonfinite_samples": 0,
+              "state_error": null,
+              "reward_nonfinite_samples": 0,
+              "reward_error": null
+            },
+            "non_push_endpoint": {
+              "samples": 16,
+              "state_nonfinite_samples": 0,
+              "state_error": 6.448244094848633,
+              "reward_nonfinite_samples": 0,
+              "reward_error": 0.24829211831092834
+            }
+          }
+        }
+      }
+    }
+  }
+}

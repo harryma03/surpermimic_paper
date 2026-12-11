@@ -1,0 +1,221 @@
+<mujoco model="d5w_evt3">
+  <compiler angle="radian" meshdir="../../../../source/basic_loco_lib/basic_loco_lib/assets/d5w_evt3/meshes" />
+  <!--Nominal D5W training URDF cylinders, merged inertias and Newton self-collision filters; visual STL geoms remain non-colliding.-->
+  <option cone="pyramidal" impratio="1" timestep="0.005" integrator="implicitfast" iterations="100" ls_iterations="50" tolerance="1e-6" />
+  <asset>
+    <mesh name="base_link" file="base_link.STL" />
+    <mesh name="imu_link" file="imu_link.STL" />
+    <mesh name="F_Lidar_Link" file="F_Lidar_Link.STL" />
+    <mesh name="R_Lidar_Link" file="R_Lidar_Link.STL" />
+    <mesh name="FL_hip_link" file="FL_hip_link.STL" />
+    <mesh name="FL_thigh_link" file="FL_thigh_link.STL" />
+    <mesh name="FL_calf_link" file="FL_calf_link.STL" />
+    <mesh name="FL_foot_link" file="FL_foot_link.STL" />
+    <mesh name="FR_hip_link" file="FR_hip_link.STL" />
+    <mesh name="FR_thigh_link" file="FR_thigh_link.STL" />
+    <mesh name="FR_calf_link" file="FR_calf_link.STL" />
+    <mesh name="FR_foot_link" file="FR_foot_link.STL" />
+    <mesh name="RL_hip_link" file="RL_hip_link.STL" />
+    <mesh name="RL_thigh_link" file="RL_thigh_link.STL" />
+    <mesh name="RL_calf_link" file="RL_calf_link.STL" />
+    <mesh name="RL_foot_link" file="RL_foot_link.STL" />
+    <mesh name="RR_hip_link" file="RR_hip_link.STL" />
+    <mesh name="RR_thigh_link" file="RR_thigh_link.STL" />
+    <mesh name="RR_calf_link" file="RR_calf_link.STL" />
+    <mesh name="RR_foot_link" file="RR_foot_link.STL" />
+  </asset>
+  <worldbody>
+    <body name="base_link" pos="0.0 0.0 0.65">
+      <inertial pos="-0.000218746 0.00770202 0.0191928" quat="-0.000777048 0.704944 0.0204678 0.708967" mass="24.0135" diaginertia="0.7506 0.655517 0.191744" />
+      <joint name="root" type="free" limited="false" actuatorfrclimited="false" />
+      <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.75294 0.75294 0.75294 1" mesh="base_link" />
+      <geom pos="0.0405 -0.0232 0.0591" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.89804 0.91765 0.92941 1" mesh="imu_link" />
+      <geom pos="0.309 0 0.05" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.65882 0.61961 0.56078 1" mesh="F_Lidar_Link" />
+      <geom pos="-0.309 0 0.05" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.65882 0.61961 0.56078 1" mesh="R_Lidar_Link" />
+      <site name="imu" size="0.01" pos="0.0405 -0.0232 0.0591" />
+      <body name="FL_hip_link" pos="0.265 0.075 0">
+        <inertial pos="-0.0023347 -0.0019197 -0.00044385" quat="0.524407 0.477822 0.468284 0.526682" mass="2.057" diaginertia="0.00377025 0.00255206 0.00234769" />
+        <joint name="FL_hip_joint" pos="0 0 0" axis="1 0 0" range="-0.87266 0.87266" actuatorfrcrange="-150 150" damping="0" armature="0" frictionloss="0" />
+        <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.89804 0.91765 0.92941 1" mesh="FL_hip_link" />
+        <body name="FL_thigh_link" pos="0 0.1407 0">
+          <inertial pos="-0.0041639 -0.032019 -0.032264" quat="0.978882 0.127445 0.02665 0.157598" mass="3.8712" diaginertia="0.0258067 0.0253673 0.00625596" />
+          <joint name="FL_thigh_joint" pos="0 0 0" axis="0 1 0" range="-1.623 3.089" actuatorfrcrange="-150 150" damping="0" armature="0" frictionloss="0" />
+          <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.89804 0.91765 0.92941 1" mesh="FL_thigh_link" />
+          <body name="FL_calf_link" pos="0 0 -0.27">
+            <inertial pos="-0.0003714 0.010094 -0.21539" quat="0.717662 0.0109639 -0.0306295 0.695631" mass="1.1419" diaginertia="0.0106341 0.0103076 0.000729348" />
+            <joint name="FL_calf_joint" pos="0 0 0" axis="0 1 0" range="-2.69 -0.626" actuatorfrcrange="-150 150" damping="0" armature="0" frictionloss="0" />
+            <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.89804 0.91765 0.92941 1" mesh="FL_calf_link" />
+            <body name="FL_foot_link" pos="0 0 -0.26999">
+              <inertial pos="1.5405e-06 0.049371 2.1115e-06" quat="0.653283 0.270599 0.270598 0.65328" mass="0.93129" diaginertia="0.00553 0.00293001 0.00292999" />
+              <joint name="FL_foot_joint" pos="0 0 0" axis="0 1 0" range="-1e+20 1e+20" actuatorfrcrange="-18 18" damping="0" armature="0" frictionloss="0" limited="false" />
+              <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.19608 0.19608 0.19608 1" mesh="FL_foot_link" />
+              <geom name="FL_foot_link_collision_0" size="0.098 0.0225" pos="0 0.05 0" quat="0.707107 0.707107 0 0" type="cylinder" contype="17" conaffinity="16334" friction="1 0.005 0.0001" solref="0.02" solimp="0.9 0.95 0.001" gap="0.01" group="2" />
+            </body>
+            <geom name="FL_calf_link_collision_0" size="0.016 0.12" pos="0 0 -0.18" quat="0.99875 0 -0.049979 0" type="cylinder" contype="33" conaffinity="16270" friction="1 0.005 0.0001" solref="0.02" solimp="0.9 0.95 0.001" gap="0.01" group="2" />
+          </body>
+          <geom name="FL_thigh_link_collision_0" size="0.028 0.14" pos="-0.02 0 -0.1" type="cylinder" contype="65" conaffinity="16286" friction="1 0.005 0.0001" solref="0.02" solimp="0.9 0.95 0.001" gap="0.01" group="2" />
+        </body>
+      </body>
+      <body name="FR_hip_link" pos="0.265 -0.075 0">
+        <inertial pos="-0.0023347 0.0019197 -0.00044382" quat="0.526669 0.468322 0.477787 0.524418" mass="2.057" diaginertia="0.00378024 0.00255207 0.00234769" />
+        <joint name="FR_hip_joint" pos="0 0 0" axis="1 0 0" range="-0.87266 0.87266" actuatorfrcrange="-150 150" damping="0" armature="0" frictionloss="0" />
+        <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.89804 0.91765 0.92941 1" mesh="FR_hip_link" />
+        <body name="FR_thigh_link" pos="0 -0.1407 0">
+          <inertial pos="-0.0041641 0.03202 -0.032263" quat="0.978882 -0.127445 0.02665 -0.157598" mass="3.8712" diaginertia="0.0258067 0.0253673 0.00625596" />
+          <joint name="FR_thigh_joint" pos="0 0 0" axis="0 1 0" range="-1.623 3.089" actuatorfrcrange="-150 150" damping="0" armature="0" frictionloss="0" />
+          <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.89804 0.91765 0.92941 1" mesh="FR_thigh_link" />
+          <body name="FR_calf_link" pos="0 0 -0.27">
+            <inertial pos="-0.00037158 -0.010094 -0.21539" quat="0.695631 -0.0306295 0.0109639 0.717662" mass="1.1419" diaginertia="0.0106341 0.0103076 0.000729348" />
+            <joint name="FR_calf_joint" pos="0 0 0" axis="0 1 0" range="-2.69 -0.626" actuatorfrcrange="-150 150" damping="0" armature="0" frictionloss="0" />
+            <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.89804 0.91765 0.92941 1" mesh="FR_calf_link" />
+            <body name="FR_foot_link" pos="0 0 -0.26999">
+              <inertial pos="-1.4027e-06 -0.049369 2.2495e-06" quat="0.270599 0.653282 0.653281 0.270597" mass="0.93129" diaginertia="0.00553 0.00293007 0.00292992" />
+              <joint name="FR_foot_joint" pos="0 0 0" axis="0 1 0" range="-1e+20 1e+20" actuatorfrcrange="-18 18" damping="0" armature="0" frictionloss="0" limited="false" />
+              <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.19608 0.19608 0.19608 1" mesh="FR_foot_link" />
+              <geom name="FR_foot_link_collision_0" size="0.098 0.0225" pos="0 -0.05 0" quat="0.707107 0.707107 0 0" type="cylinder" contype="129" conaffinity="15998" friction="1 0.005 0.0001" solref="0.02" solimp="0.9 0.95 0.001" gap="0.01" group="2" />
+            </body>
+            <geom name="FR_calf_link_collision_0" size="0.016 0.12" pos="0 0 -0.18" quat="0.99875 0 -0.049979 0" type="cylinder" contype="257" conaffinity="15486" friction="1 0.005 0.0001" solref="0.02" solimp="0.9 0.95 0.001" gap="0.01" group="2" />
+          </body>
+          <geom name="FR_thigh_link_collision_0" size="0.028 0.14" pos="-0.02 0 -0.1" type="cylinder" contype="513" conaffinity="15614" friction="1 0.005 0.0001" solref="0.02" solimp="0.9 0.95 0.001" gap="0.01" group="2" />
+        </body>
+      </body>
+      <body name="RL_hip_link" pos="-0.265 0.075 0">
+        <inertial pos="0.0023347 -0.0019197 -0.00044354" quat="0.468535 0.526457 0.524179 0.478073" mass="2.057" diaginertia="0.00377025 0.00255202 0.00234773" />
+        <joint name="RL_hip_joint" pos="0 0 0" axis="1 0 0" range="-0.87266 0.87266" actuatorfrcrange="-150 150" damping="0" armature="0" frictionloss="0" />
+        <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.89804 0.91765 0.92941 1" mesh="RL_hip_link" />
+        <body name="RL_thigh_link" pos="0 0.1407 0">
+          <inertial pos="-0.0042334 -0.032019 -0.032355" quat="0.975131 0.127638 0.0237834 0.179618" mass="3.8712" diaginertia="0.0257065 0.0253578 0.00628567" />
+          <joint name="RL_thigh_joint" pos="0 0 0" axis="0 1 0" range="-1.623 3.089" actuatorfrcrange="-150 150" damping="0" armature="0" frictionloss="0" />
+          <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.89804 0.91765 0.92941 1" mesh="RL_thigh_link" />
+          <body name="RL_calf_link" pos="0 0 -0.27">
+            <inertial pos="-0.0003714 0.010094 -0.21539" quat="0.717662 0.0109639 -0.0306295 0.695631" mass="1.1419" diaginertia="0.0106341 0.0103076 0.000729348" />
+            <joint name="RL_calf_joint" pos="0 0 0" axis="0 1 0" range="-2.69 -0.626" actuatorfrcrange="-150 150" damping="0" armature="0" frictionloss="0" />
+            <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.89804 0.91765 0.92941 1" mesh="RL_calf_link" />
+            <body name="RL_foot_link" pos="0 0 -0.26999">
+              <inertial pos="1.5402e-06 0.049371 2.1146e-06" quat="0.653282 0.270599 0.270597 0.653281" mass="0.93129" diaginertia="0.00553 0.00293008 0.00292992" />
+              <joint name="RL_foot_joint" pos="0 0 0" axis="0 1 0" range="-1e+20 1e+20" actuatorfrcrange="-18 18" damping="0" armature="0" frictionloss="0" limited="false" />
+              <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.19608 0.19608 0.19608 1" mesh="RL_foot_link" />
+              <geom name="RL_foot_link_collision_0" size="0.098 0.0225" pos="0 0.05 0" quat="0.707107 0.707107 0 0" type="cylinder" contype="1025" conaffinity="13310" friction="1 0.005 0.0001" solref="0.02" solimp="0.9 0.95 0.001" gap="0.01" group="2" />
+            </body>
+            <geom name="RL_calf_link_collision_0" size="0.016 0.12" pos="0 0 -0.18" quat="0.99875 0 -0.049979 0" type="cylinder" contype="2049" conaffinity="9214" friction="1 0.005 0.0001" solref="0.02" solimp="0.9 0.95 0.001" gap="0.01" group="2" />
+          </body>
+          <geom name="RL_thigh_link_collision_0" size="0.028 0.14" pos="-0.02 0 -0.1" type="cylinder" contype="4097" conaffinity="10238" friction="1 0.005 0.0001" solref="0.02" solimp="0.9 0.95 0.001" gap="0.01" group="2" />
+        </body>
+      </body>
+      <body name="RR_hip_link" pos="-0.265 -0.075 0">
+        <inertial pos="0.0023347 0.0019197 -0.00044382" quat="0.477822 0.524407 0.526682 0.468284" mass="2.057" diaginertia="0.00377025 0.00255206 0.00234769" />
+        <joint name="RR_hip_joint" pos="0 0 0" axis="1 0 0" range="-0.87266 0.87266" actuatorfrcrange="-150 150" damping="0" armature="0" frictionloss="0" />
+        <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="1 1 1 1" mesh="RR_hip_link" />
+        <body name="RR_thigh_link" pos="0 -0.1407 0">
+          <inertial pos="-0.0042334 0.032021 -0.032355" quat="0.975131 -0.127638 0.0237834 -0.179618" mass="3.8712" diaginertia="0.0257065 0.0253578 0.00628567" />
+          <joint name="RR_thigh_joint" pos="0 0 0" axis="0 1 0" range="-1.623 3.089" actuatorfrcrange="-150 150" damping="0" armature="0" frictionloss="0" />
+          <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="1 0.94902 0.89804 1" mesh="RR_thigh_link" />
+          <body name="RR_calf_link" pos="0 0 -0.27">
+            <inertial pos="-0.00037163 -0.010129 -0.21539" quat="0.695595 -0.0307016 0.0110386 0.717693" mass="1.1419" diaginertia="0.0106343 0.0103076 0.000730111" />
+            <joint name="RR_calf_joint" pos="0 0 0" axis="0 1 0" range="-2.69 -0.626" actuatorfrcrange="-150 150" damping="0" armature="0" frictionloss="0" />
+            <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.89804 0.91765 0.92941 1" mesh="RR_calf_link" />
+            <body name="RR_foot_link" pos="0 0 -0.26999">
+              <inertial pos="-2.7275e-06 -0.049429 -4.2457e-07" quat="0.653282 0.270599 0.270597 0.653281" mass="0.93129" diaginertia="0.00553 0.00293001 0.00292999" />
+              <joint name="RR_foot_joint" pos="0 0 0" axis="0 1 0" range="-1e+20 1e+20" actuatorfrcrange="-18 18" damping="0" armature="0" frictionloss="0" limited="false" />
+              <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.19608 0.19608 0.19608 1" mesh="RR_foot_link" />
+              <geom name="RR_foot_link_collision_0" size="0.098 0.0225" pos="0 -0.05 0" quat="0.707107 0.707107 0 0" type="cylinder" contype="8193" conaffinity="8190" friction="1 0.005 0.0001" solref="0.02" solimp="0.9 0.95 0.001" gap="0.01" group="2" />
+            </body>
+            <geom name="RR_calf_link_collision_0" size="0.016 0.12" pos="0 0 -0.18" quat="0.99875 0 -0.049979 0" type="cylinder" conaffinity="8190" friction="1 0.005 0.0001" solref="0.02" solimp="0.9 0.95 0.001" gap="0.01" group="2" />
+          </body>
+          <geom name="RR_thigh_link_collision_0" size="0.028 0.14" pos="-0.02 0 -0.1" type="cylinder" conaffinity="16382" friction="1 0.005 0.0001" solref="0.02" solimp="0.9 0.95 0.001" gap="0.01" group="2" />
+        </body>
+      </body>
+      <geom name="base_link_collision_0" size="0.035" pos="0.343 0 0.05" contype="3" conaffinity="16380" friction="1 0.005 0.0001" solref="0.02" solimp="0.9 0.95 0.001" gap="0.01" group="2" />
+      <geom name="base_link_collision_1" size="0.035" pos="-0.343 0 0.05" contype="5" conaffinity="16378" friction="1 0.005 0.0001" solref="0.02" solimp="0.9 0.95 0.001" gap="0.01" group="2" />
+      <geom name="base_link_collision_2" size="0.185 0.15 0.085" pos="0 0 0.02" type="box" contype="9" conaffinity="16374" friction="1 0.005 0.0001" solref="0.02" solimp="0.9 0.95 0.001" gap="0.01" group="2" />
+    </body>
+    <geom name="ground" type="plane" size="0 0 0.1" friction="1 0.005 0.0001" rgba="0.3 0.35 0.4 1" />
+    <light pos="0 0 4" dir="0 0 -1" diffuse="0.8 0.8 0.8" />
+  </worldbody>
+  <actuator>
+    <motor ctrlrange="-150 150" name="FL_hip" joint="FL_hip_joint" />
+    <motor ctrlrange="-150 150" name="FL_thigh" joint="FL_thigh_joint" />
+    <motor ctrlrange="-150 150" name="FL_calf" joint="FL_calf_joint" />
+    <motor ctrlrange="-18 18" name="FL_foot" joint="FL_foot_joint" />
+    <motor ctrlrange="-150 150" name="FR_hip" joint="FR_hip_joint" />
+    <motor ctrlrange="-150 150" name="FR_thigh" joint="FR_thigh_joint" />
+    <motor ctrlrange="-150 150" name="FR_calf" joint="FR_calf_joint" />
+    <motor ctrlrange="-18 18" name="FR_foot" joint="FR_foot_joint" />
+    <motor ctrlrange="-150 150" name="RL_hip" joint="RL_hip_joint" />
+    <motor ctrlrange="-150 150" name="RL_thigh" joint="RL_thigh_joint" />
+    <motor ctrlrange="-150 150" name="RL_calf" joint="RL_calf_joint" />
+    <motor ctrlrange="-18 18" name="RL_foot" joint="RL_foot_joint" />
+    <motor ctrlrange="-150 150" name="RR_hip" joint="RR_hip_joint" />
+    <motor ctrlrange="-150 150" name="RR_thigh" joint="RR_thigh_joint" />
+    <motor ctrlrange="-150 150" name="RR_calf" joint="RR_calf_joint" />
+    <motor ctrlrange="-18 18" name="RR_foot" joint="RR_foot_joint" />
+  </actuator>
+  <contact>
+    <exclude body1="base_link" body2="FL_hip_link" />
+    <exclude body1="base_link" body2="FR_hip_link" />
+    <exclude body1="base_link" body2="RL_hip_link" />
+    <exclude body1="base_link" body2="RR_hip_link" />
+    <exclude body1="FL_hip_link" body2="FL_thigh_link" />
+    <exclude body1="FL_hip_link" body2="FL_calf_link" />
+    <exclude body1="FL_hip_link" body2="FL_foot_link" />
+    <exclude body1="FL_hip_link" body2="FR_hip_link" />
+    <exclude body1="FL_hip_link" body2="FR_thigh_link" />
+    <exclude body1="FL_hip_link" body2="FR_calf_link" />
+    <exclude body1="FL_hip_link" body2="FR_foot_link" />
+    <exclude body1="FL_hip_link" body2="RL_hip_link" />
+    <exclude body1="FL_hip_link" body2="RL_thigh_link" />
+    <exclude body1="FL_hip_link" body2="RL_calf_link" />
+    <exclude body1="FL_hip_link" body2="RL_foot_link" />
+    <exclude body1="FL_hip_link" body2="RR_hip_link" />
+    <exclude body1="FL_hip_link" body2="RR_thigh_link" />
+    <exclude body1="FL_hip_link" body2="RR_calf_link" />
+    <exclude body1="FL_hip_link" body2="RR_foot_link" />
+    <exclude body1="FL_thigh_link" body2="FL_calf_link" />
+    <exclude body1="FL_thigh_link" body2="FR_hip_link" />
+    <exclude body1="FL_thigh_link" body2="RL_hip_link" />
+    <exclude body1="FL_thigh_link" body2="RR_hip_link" />
+    <exclude body1="FL_calf_link" body2="FL_foot_link" />
+    <exclude body1="FL_calf_link" body2="FR_hip_link" />
+    <exclude body1="FL_calf_link" body2="RL_hip_link" />
+    <exclude body1="FL_calf_link" body2="RR_hip_link" />
+    <exclude body1="FL_foot_link" body2="FR_hip_link" />
+    <exclude body1="FL_foot_link" body2="RL_hip_link" />
+    <exclude body1="FL_foot_link" body2="RR_hip_link" />
+    <exclude body1="FR_hip_link" body2="FR_thigh_link" />
+    <exclude body1="FR_hip_link" body2="FR_calf_link" />
+    <exclude body1="FR_hip_link" body2="FR_foot_link" />
+    <exclude body1="FR_hip_link" body2="RL_hip_link" />
+    <exclude body1="FR_hip_link" body2="RL_thigh_link" />
+    <exclude body1="FR_hip_link" body2="RL_calf_link" />
+    <exclude body1="FR_hip_link" body2="RL_foot_link" />
+    <exclude body1="FR_hip_link" body2="RR_hip_link" />
+    <exclude body1="FR_hip_link" body2="RR_thigh_link" />
+    <exclude body1="FR_hip_link" body2="RR_calf_link" />
+    <exclude body1="FR_hip_link" body2="RR_foot_link" />
+    <exclude body1="FR_thigh_link" body2="FR_calf_link" />
+    <exclude body1="FR_thigh_link" body2="RL_hip_link" />
+    <exclude body1="FR_thigh_link" body2="RR_hip_link" />
+    <exclude body1="FR_calf_link" body2="FR_foot_link" />
+    <exclude body1="FR_calf_link" body2="RL_hip_link" />
+    <exclude body1="FR_calf_link" body2="RR_hip_link" />
+    <exclude body1="FR_foot_link" body2="RL_hip_link" />
+    <exclude body1="FR_foot_link" body2="RR_hip_link" />
+    <exclude body1="RL_hip_link" body2="RL_thigh_link" />
+    <exclude body1="RL_hip_link" body2="RL_calf_link" />
+    <exclude body1="RL_hip_link" body2="RL_foot_link" />
+    <exclude body1="RL_hip_link" body2="RR_hip_link" />
+    <exclude body1="RL_hip_link" body2="RR_thigh_link" />
+    <exclude body1="RL_hip_link" body2="RR_calf_link" />
+    <exclude body1="RL_hip_link" body2="RR_foot_link" />
+    <exclude body1="RL_thigh_link" body2="RL_calf_link" />
+    <exclude body1="RL_thigh_link" body2="RR_hip_link" />
+    <exclude body1="RL_calf_link" body2="RL_foot_link" />
+    <exclude body1="RL_calf_link" body2="RR_hip_link" />
+    <exclude body1="RL_foot_link" body2="RR_hip_link" />
+    <exclude body1="RR_hip_link" body2="RR_thigh_link" />
+    <exclude body1="RR_hip_link" body2="RR_calf_link" />
+    <exclude body1="RR_hip_link" body2="RR_foot_link" />
+    <exclude body1="RR_thigh_link" body2="RR_calf_link" />
+    <exclude body1="RR_calf_link" body2="RR_foot_link" />
+  </contact>
+</mujoco>

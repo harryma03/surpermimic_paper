@@ -1,0 +1,8 @@
+{
+  "mode": "velocity",
+  "scenario": "wminus",
+  "frames": 200,
+  "leg_action_difference_rms": 0.6168116725124622,
+  "wheel_action_difference_rms": 0.3887753794257391,
+  "wheel_action_rms": 0.724700499442792
+}

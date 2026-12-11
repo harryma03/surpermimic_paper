@@ -1,0 +1,10 @@
+{
+  "requested": "cuda:0",
+  "environment": "cuda:0",
+  "world_model": "cuda:0",
+  "actor": "cuda:0",
+  "critic": "cuda:0",
+  "replay": "cuda:0",
+  "matmul_allow_tf32": true,
+  "gpu_name": "NVIDIA GeForce RTX 4090"
+}

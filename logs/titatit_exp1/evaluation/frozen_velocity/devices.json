@@ -1,0 +1,9 @@
+{
+  "requested": "cpu",
+  "environment": "cpu",
+  "world_model": "cpu",
+  "actor": "cpu",
+  "critic": "cpu",
+  "replay": "cpu",
+  "matmul_allow_tf32": true
+}
